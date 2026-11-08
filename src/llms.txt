@@ -1,0 +1,35 @@
+# PileTrix Studio
+
+> PileTrix Studio is professional Windows software for the analysis of a single deep foundation element under combined axial and lateral loads in layered soil, made by RamisoftSolutions for practising engineers on real projects. Drilled-shaft analysis is free, with no limit on model size, no time limit, no watermark and no account required.
+
+## What it does
+
+- Single drilled shafts and caissons, driven precast pretensioned concrete piles and driven steel H-piles under combined axial and lateral loads in layered soil.
+- The lateral response by the p-y method on a finite-difference beam on nonlinear springs, coupled with the axial response on t-z and Q-z springs, for every load combination.
+- Soil models layer by layer: Matlock soft clay, stiff clay below and above the water table (Reese; Reese and Welch), Reese sand, API sand, weak rock, strong rock and a linear soil, with a water table and effective stress, the Georgiadis correction and AASHTO group p-multipliers.
+- ACI 318-25 section strength on a Mander-confined fiber section: the axial-moment interaction diagram and shear, with each node's stiffness from the section's moment-curvature response.
+- Soil mobilization against a resistance-factored capacity and an independent global-equilibrium audit of every solution; a governing case for section strength, for soil capacity, and for deflection and settlement.
+- The governing report, CSV export and the PDF submittal report.
+
+## Free, with no limits
+
+- The free program covers the drilled shaft: the coupled lateral and axial analysis, the eight built-in p-y soil models, the ACI 318-25 section check, the soil and equilibrium checks, every load case, the PDF submittal report and project files on your own computer.
+- The program sets no limit on the number of pile analyses in a project, soil layers or load cases, in any plan.
+- No time limit, no watermark, no advertising and no telemetry. No account is needed, and it works offline.
+- It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing restricts commercial use.
+- A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, an AI assistant connector, and a free trial of every Pro feature.
+- Pro features include driven precast pretensioned piles and steel H-piles, user-defined tabular p-y curves, pushover capacity curves, the AI Assistant, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs a StruTrix Studio subscription or trial). Pro pricing has not been announced.
+
+## Pages
+
+- [Home](https://www.piletrix.com/): what the program does, the three pile systems, the plans, and what is coming soon
+- [Features](https://www.piletrix.com/features/): the engineering in detail, the validation, and what it does not do
+- [Pricing](https://www.piletrix.com/pricing/): the free, signed-in and Pro plans compared, and questions answered
+- [What's new](https://www.piletrix.com/whats-new/): every release in the Microsoft Store, newest first
+- [Support](https://www.piletrix.com/support/): the user's manual, bug reports and feature requests
+- [Microsoft Store listing](https://apps.microsoft.com/detail/9N0QPQL17F66): where to get it
+- [Terms of use](https://www.piletrix.com/terms/) and [privacy policy](https://www.piletrix.com/privacy/)
+
+## The family
+
+PileTrix Studio is one of three programs from RamisoftSolutions, with one account for all of them: FoundaTrix Studio for rigid foundations (https://www.foundatrix.com) and StruTrix Studio for three-dimensional frames (https://www.strutrix.com).

@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Features — PileTrix Studio</title>
-<meta name="description" content="What PileTrix Studio computes for drilled shafts, precast pretensioned piles and steel H-piles: coupled p-y and axial analysis, nine soil models, ACI 318-25 and AISC 360-22 section checks, FHWA axial capacity, soil and equilibrium audits, pushover and the PDF report." />
+<meta name="description" content="What PileTrix Studio computes for drilled shafts, precast pretensioned piles and steel H-piles: coupled p-y and axial analysis, nine soil models, ACI 318-25 and AISC 360-22 section checks, FHWA axial capacity, soil and equilibrium audits, head loads read from a StruTrix Studio structure, pushover and the PDF report. Drilled shafts are free, with no limit on model size or time." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0a0f1c" />
 <meta property="og:type" content="website" />
@@ -32,6 +32,7 @@
           <li><a href="/features/" aria-current="page">Features</a></li>
           <li><a href="/#pro">Pro</a></li>
           <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/support/">Support</a></li>
         </ul>
       </nav>
@@ -72,6 +73,7 @@
         <li><a href="#axial">Axial</a></li>
         <li><a href="#section">Section</a></li>
         <li><a href="#checks">Checks</a></li>
+        <li><a href="#structure-link">From StruTrix</a></li>
         <li><a href="#driven">Driven piles</a></li>
         <li><a href="#pushover">Pushover</a></li>
         <li><a href="#report">Report</a></li>
@@ -305,6 +307,47 @@
           <p>Copy load cases to a spreadsheet, edit them there and paste them straight back, with no file to convert.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== Head loads from StruTrix Studio ===================== -->
+  <section id="structure-link" aria-labelledby="structure-link-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--premium">Head loads from StruTrix Studio &middot; Pro</p>
+        <h2 id="structure-link-title">A pile's head loads, read from the structure above it.</h2>
+        <p>Where the structure is a <a href="https://www.strutrix.com/" target="_blank" rel="noopener">StruTrix Studio</a> model saved in the same cloud job, Loads &gt; From StruTrix Studio reads the reaction at one of its supports as the loads at the pile's head, under one of its load combinations or one of its basic load cases, as StruTrix Studio solved it and saved it. A Pro feature of PileTrix Studio, which needs your own StruTrix Studio subscription or trial as well.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal">
+          <h3>What it reads</h3>
+          <p>One support's reaction, under every solved combination (one load case each), one combination or one basic load case. A basic case is offered only where the structure's run gave it reactions of its own: a structure with a tension-only or compression-only member, or a support spring that acts one way, is read through its combinations. A combination with the seismic load effect including overstrength is not offered.</p>
+        </div>
+        <div class="card reveal">
+          <h3>The reaction, reversed</h3>
+          <p>The structure pushes back on the pile as hard as the support pushes on the structure. P is the reaction's downward force, so a support pushing the structure up by 52 kips is 52 kips of compression; V its horizontal force along the plane; M its moment bending the pile in the plane, used only when the head is free.</p>
+        </div>
+        <div class="card reveal">
+          <h3>One plane at a time</h3>
+          <p>Along the structure's X, along its Y, or both, one load case in each. The shear and moment across the plane and the torsion about the pile's axis are not carried, since a pile is analysed in one plane: read the structure in both planes where both matter.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Service and dead load, from the combination</h3>
+          <p>Service is checked for an allowable stress or service combination and for a basic load case, and unchecked for a strength combination. The dead load factor is the combination's factor on its dead load, read from its terms; for a basic load case it is 1.0 for the dead load case and 0 otherwise.</p>
+        </div>
+        <div class="card reveal">
+          <h3>It follows the structure</h3>
+          <p>Before every run, Run Analysis and Run All alike, each linked case reads its structure again. A newer saved version is read in place of the one before and you are told so, and one Undo takes it back; a save that changed nothing the run covers is noted, and the loads are said to be unchanged.</p>
+        </div>
+        <div class="card reveal">
+          <h3>Left out by name, never guessed</h3>
+          <p>A case whose structure cannot be read, whose latest version was saved with a change its run did not cover, or that no longer finds the support or combination it reads, is left out of the run by name, and the rest of the analysis runs. A run never asks you to sign in.</p>
+        </div>
+      </div>
+      <p class="types-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+        <span><strong>Every rule, in the manual.</strong> A linked case's P, V, M, Service and dead load factor are the structure's and cannot be typed, and Loads &gt; Unlink keeps the loads last read as typed values. The User's Manual's section 6.5 states every rule, and section 13.2 walks through an example from a building frame to a pile's load cases.</span>
+      </p>
     </div>
   </section>
 
@@ -679,6 +722,7 @@
           <li><a href="/features/">Features</a></li>
           <li><a href="/#pro">Pro</a></li>
           <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/#download">Download</a></li>
         </ul>
       </div>

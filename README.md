@@ -31,13 +31,20 @@ source: no engine code, no project files, no cloud configuration, no build outpu
 
 | Path | File | What it is |
 |---|---|---|
-| `/` | `src/index.html` | Home: what the program does, the three pile systems, the free checks, Pro, the AI Assistant, what is coming soon, plans, download, support |
-| `/features/` | `src/features/index.html` | The engineering in detail: methods, soil models, axial capacity, section checks, driven piles, audits, limits, validation, references |
+| `/` | `src/index.html` | Home: what the program does, the three pile systems, the free checks, Pro, head loads from StruTrix Studio (`#structure-link`), the AI Assistant, what is coming soon, plans, download, support |
+| `/features/` | `src/features/index.html` | The engineering in detail: methods, soil models, axial capacity, section checks, head loads from StruTrix Studio (`#structure-link`), driven piles, audits, limits, validation, references |
 | `/pricing/` | `src/pricing/index.html` | Free, signed in, and Pro, with a comparison table and questions |
+| `/whats-new/` | `src/whats-new/index.html` | Release notes, newest first: one card per Microsoft Store release, from the Store's own "What's new" text |
 | `/support/` | `src/support/index.html` | Where to report a bug, ask for a feature or write privately |
 | `/privacy/` | `src/privacy/index.html` | Privacy policy |
 | `/terms/` | `src/terms/index.html` | Terms of use, including the engineering disclaimer |
 | (any 404) | `src/404.html` | Not-found page |
+| `/llms.txt` | `src/llms.txt` | A plain-text summary of the program for AI tools (the llms.txt convention) |
+
+`/whats-new/` gets a new release card on top with every Store release: move `release--latest` and the Latest badge to it,
+take its text from the "What's new" the release was submitted with (`PileTrix.Store/StoreListing.md`, section 6, in the
+program's repository), checked against the manual, and state the display version (Help > About) and the Store's package
+version. `src/llms.txt` is served at https://www.piletrix.com/llms.txt; keep it to what the pages say.
 
 `styles.css` and `site.js` are FoundaTrix Studio's site's own files (www.foundatrix.com, the sibling product), so the
 two product sites read as one family; PileTrix Studio's few additions sit at the end of `styles.css` under their own heading.
@@ -106,6 +113,8 @@ illustrations.
 | Microsoft Store link | `src/index.html`, `#download`; every "Download" button goes to `/#download` | Settled 2026-10-16, the day the listing went live: the `.store-btn` links `https://apps.microsoft.com/detail/9N0QPQL17F66` (Store ID 9N0QPQL17F66), as FoundaTrix Studio's site does. The requirements are the Store package's: Windows 10 version 2004 or later, x64 (Windows 11 on ARM by emulation), the runtime included |
 | Current installer | (retired) | The "Install the current release" button to the ClickOnce publish page was retired with the Store link; existing ClickOnce installs keep updating themselves |
 | GitHub repository | Every GitHub icon and the issue links | `https://github.com/CoolRamin/PileAxis-site` |
+| Head loads from StruTrix Studio | Home `#structure-link` (and its line in `#pro`), the Pro plan; Features `#structure-link` and its subnav entry; `/pricing/` (the Pro plan, the comparison's Pro features, the trial steps and the three-programs note); `/whats-new/` (12.029) | Released to every engineer with Pro in PileTrix Studio 12.025 and in the Store with 12.029 (2026-11-07). Described as the manual's §6.5 states it: one support's reaction under a combination or a basic load case, in the plane chosen (X, Y or both), the shear and moment across the plane and the torsion not carried, the latest saved version read before every run; Pro, and it needs the engineer's own StruTrix Studio subscription or trial as well |
+| Free, with no limits, for real projects | Home: the description and og:description, the announce bar, the hero's assurances ("No size limit"), the free section (heading, text, and two tiles: No limit on model size, Made for real projects; "nothing is watermarked" on the trial tile), the Free plan; `/pricing/`: the description and og tags, the headline, the hero text, the Free plan, three questions (model size, real projects, a catch), the closing; the Features description; `src/llms.txt`; the JSON-LD on Home (SoftwareApplication) and `/pricing/` (FAQPage) | Stated on 2026-11-07 at the owner's word, as www.strutrix.com states it. Each claim was checked in the program's source by the parent session that day: nothing caps the number of pile analyses in a project, soil layers or load cases at any tier; the free part has no time limit (it is not a trial); the free PDF report carries no watermark; the terms of use restrict no commercial use, and the program is professional software, not a student or evaluation edition. The free part is the drilled shaft (the site's own list); the Pro features stay a separate set, named as before. No model size the program was developed or timed on is claimed (that number is StruTrix Studio's). The FAQ's JSON-LD is worked from the page's own questions: change a question, change the block. Never write "free to start" |
 
 The privacy policy and terms of use are the text of `PileTrix Studio.Store/PrivacyPolicy.md` and `TermsOfUse.md` in the
 program's repository (effective October 15, 2026). Change both together.
