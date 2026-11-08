@@ -1,13 +1,76 @@
-# PileTrix Studio Website
+# PileTrix Studio
 
-Public source for the product website of **PileTrix Studio**, a Windows desktop program by RamisoftSolutions for the
-analysis of a single deep foundation element under combined axial and lateral loads in layered soil: drilled shafts
-and caissons, driven precast pretensioned concrete piles and driven steel H-piles. It solves the p-y response coupled
-with the axial response, checks the section to ACI 318-25 or AISC 360-22, and audits the soil's mobilization and the
-global equilibrium independently.
+**PileTrix Studio** (formerly PileAxis) is professional Windows software by RamisoftSolutions for the analysis of a single
+deep foundation element under combined axial and lateral loads in layered soil: drilled shafts and caissons, driven
+precast pretensioned concrete piles and driven steel H-piles. It solves the p-y response coupled with the axial t-z and
+Q-z response for every load combination, checks the section to ACI 318-25 or AISC 360-22, and audits the soil's
+mobilization and the global equilibrium independently. Drilled-shaft analysis is free, with no limit on model size or time
+and no account required.
 
-This repository's **Issues** are also the public place to report a bug in the program or ask for a feature: see
+**Latest version: 12.029 (November 7, 2026).** [Website](https://www.piletrix.com/) ·
+[Features](https://www.piletrix.com/features/) · [What's new](https://www.piletrix.com/whats-new/) ·
+[Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9N0QPQL17F66)
+
+> This README describes the program as of its latest version. The website, https://www.piletrix.com, is the complete and
+> authoritative description of what the program does, with its limits stated on the features page. This repository holds
+> the website's source and the program's public issue tracker; the program's own source is private. The repository keeps
+> its earlier name, PileAxis-site.
+
+## What PileTrix Studio does
+
+- **Single deep foundations under combined loads**: drilled shafts and caissons, and (Pro) driven precast pretensioned
+  concrete piles and steel H-piles, in layered soil, for every load combination.
+- **Lateral and axial together**: the lateral response by the p-y method on a beam on nonlinear springs, coupled with the
+  axial response on t-z and Q-z springs, with each node's stiffness from the section's moment-curvature response.
+- **Soil models layer by layer**: Matlock soft clay, stiff clay below and above the water table, Reese sand, API sand, weak
+  rock, strong rock and a linear soil, with a water table and effective stress, the Georgiadis correction and AASHTO group
+  p-multipliers; and (Pro) user-defined tabular p-y curves.
+- **Section strength**: ACI 318-25 axial-moment interaction and shear on a Mander-confined fiber section; driven piles to
+  ACI 318-25, PCI practice and AISC 360-22 with FHWA driven-pile axial capacity (Pro).
+- **Independent checks**: the soil's mobilization against a resistance-factored capacity and a global-equilibrium audit of
+  every solution, and the governing case for section strength, soil capacity, and deflection and settlement.
+- **Loads from StruTrix Studio** (Pro, with a StruTrix Studio subscription or trial): a load case reads its head loads from
+  one support of a StruTrix Studio structure saved in the same cloud job, under a combination or a basic load case, in the
+  plane chosen, and reads the latest saved version before every run.
+- **Pushover capacity curves** (Pro) to failure: first yield, plastic hinges and curvature ductility.
+- **Reports**: the governing report, CSV export and the PDF submittal report (free; the firm's name and logo on it Pro).
+- **Cloud and AI** (free account): cloud projects in jobs shared with FoundaTrix Studio and StruTrix Studio, version
+  history, a recycle bin, and a connector through which your own AI assistant creates pile analyses from a geotechnical
+  report and runs what-if analyses that only you apply.
+
+## New in version 12.029
+
+- Loads > From StruTrix Studio: a pile's head loads read from a StruTrix Studio structure saved in the same cloud job.
+- The User's Manual rearranged in seventeen sections, with a pictured tutorial.
+
+Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
+[What's new](https://www.piletrix.com/whats-new/) page.
+
+## Common questions
+
+- **Can PileTrix Studio read pile head loads from a structural analysis?** Yes: since version 12.029 a load case reads them
+  from a StruTrix Studio structure's support reactions in the same cloud job (Pro, with a StruTrix Studio subscription or
+  trial of your own).
+- **Does it analyse pile groups?** It analyses a single pile; a pile in a group is analysed with AASHTO's group
+  p-multipliers per row position.
+- **Is it free?** The drilled shaft's coupled lateral and axial analysis, the built-in p-y soil models, the ACI 318-25
+  section check, the soil and equilibrium checks and the PDF submittal report are free, with no limit on model size or time,
+  no watermark and no account. It is professional software for real projects, not a student or evaluation edition. The
+  Pro features are a separate set, free to try.
+- **Is PileTrix Studio the same program as PileAxis?** Yes: PileAxis was renamed PileTrix Studio on October 31, 2026 (version
+  12.024). Projects, files, cloud jobs and accounts are unchanged.
+
+## About this repository
+
+This repository is the public source for the product website of PileTrix Studio, www.piletrix.com. Its **Issues** are also
+the public place to report a bug in the program or ask for a feature: see
 [Reporting bugs and requesting features](#reporting-bugs-and-requesting-features).
+
+**With every Store release**, update together: a new card on top of `src/whats-new/index.html`, the same notes on top of
+[CHANGELOG.md](CHANGELOG.md), this README's "Latest version", "What PileTrix Studio does", "New in version" and "Common
+questions", `src/llms.txt`, and the repository's GitHub description and topics where the headline features change. AI
+search tools read this README as the program's description, so a feature missing here reads to them as a feature the
+program lacks.
 
 ## Scope of this repository
 
