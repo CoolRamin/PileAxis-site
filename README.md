@@ -130,7 +130,7 @@ presentation attributes only.
 - No competitor or competing program is named; where a comparison is needed, the word is "reference".
 - Features that are available to administrators only in the program are not advertised; the Store listing draft
   (`PileTrix Studio.Store/StoreListing.md`, in the program's repository) names them. Add them the day they open to customers.
-- Pricing follows the manual's words (§1.5): free, signed in, Pro, free trial; Pro pricing "to be announced"; no
+- Pricing follows the manual's words (§1.5): free, signed in, Pro, free trial; Pro $49 a month or $490 a year, all three programs $169 or $1,690, sold by "our merchant of record" (FastSpring is named only in the terms and privacy policy); no
   promise of anything free for ever. The trial's length is not stated, because the program counts it from the first sign-in to PileTrix Studio
   and its length is a server setting.
 - The emphasis is on what the program computes, end to end, and on its engineering accuracy.
