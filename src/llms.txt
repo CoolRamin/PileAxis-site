@@ -19,7 +19,7 @@
 - It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing restricts commercial use.
 - A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, an AI assistant connector, and a free trial of every Pro feature.
 - Pro features include driven precast pretensioned piles and steel H-piles, user-defined tabular p-y curves, pushover capacity curves, the AI Assistant, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs a StruTrix Studio subscription or trial). Pro pricing has not been announced.
-- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for all three programs, in US dollars before tax. From the program's next update it is sold by our merchant of record, which takes the payment; every Pro feature is free to try first.
+- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. From the program's next update it is sold by our merchant of record, which takes the payment; every Pro feature is free to try first.
 
 ## Pages
 
@@ -33,4 +33,4 @@
 
 ## The family
 
-PileTrix Studio is one of three programs from RamisoftSolutions, with one account for all of them: FoundaTrix Studio for rigid foundations (https://www.foundatrix.com) and StruTrix Studio for three-dimensional frames (https://www.strutrix.com).
+PileTrix Studio is one of the three TripleTrix programs from RamisoftSolutions, with one account for all of them: FoundaTrix Studio for rigid foundations (https://www.foundatrix.com) and StruTrix Studio for three-dimensional frames (https://www.strutrix.com).
