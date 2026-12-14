@@ -2939,3 +2939,21 @@ section {
   font-size: 15px;
   color: var(--ink-soft);
 }
+
+/* Four pile systems (12.055 added directly embedded poles) */
+.types--4 {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1040px) {
+  .types--4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 620px) {
+  .types--4 {
+    grid-template-columns: 1fr;
+  }
+}

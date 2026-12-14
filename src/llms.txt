@@ -4,12 +4,19 @@
 
 ## What it does
 
-- Single drilled shafts and caissons, driven precast pretensioned concrete piles and driven steel H-piles under combined axial and lateral loads in layered soil.
+- Single drilled shafts and caissons, driven precast pretensioned concrete piles, driven steel H-piles and directly embedded wood and steel poles under combined axial and lateral loads in layered soil.
 - The lateral response by the p-y method on a finite-difference beam on nonlinear springs, coupled with the axial response on t-z and Q-z springs, for every load combination.
 - Soil models layer by layer: Matlock soft clay, stiff clay below and above the water table (Reese; Reese and Welch), Reese sand, API sand, weak rock, strong rock and a linear soil, with a water table and effective stress, the Georgiadis correction and AASHTO group p-multipliers.
 - ACI 318-25 section strength on a Mander-confined fiber section: the axial-moment interaction diagram and shear, with each node's stiffness from the section's moment-curvature response.
 - Soil mobilization against a resistance-factored capacity and an independent global-equilibrium audit of every solution; a governing case for section strength, for soil capacity, and for deflection and settlement.
 - The governing report, CSV export and the PDF submittal report.
+- Directly embedded wood and steel poles (Pro): the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 (wood) or ASCE/SEI 48-19 (steel), its capacity ratio against the soil's factored ultimate resistance, groundline deflection and rotation limits on Service cases, and Find Embedment for the least embedment that passes.
+- Parametric studies (Pro): one or two inputs swept as a curve or a heat map of the structural or soil ratio or the head deflection. Monte Carlo studies (Pro): Latin Hypercube sampling of normal, lognormal, uniform or triangular inputs, the probability of exceeding a ratio of 1 or a deflection limit, a sensitivity ranking by rank correlation, and lognormal fragility curves.
+- Your own AI assistant (for example Claude), connected to your cloud projects, creates pile analyses from a geotechnical report, reads the open analysis and its results on your computer, runs changed versions there with the program's own analysis, and proposes one that only you can apply. The program's own AI Assistant window was retired in version 12.033.
+
+## Latest version
+
+Version 12.055 (December 13, 2026): directly embedded wood and steel poles, parametric and Monte Carlo studies, and your own AI assistant in place of the AI Assistant window.
 
 ## Free, with no limits
 
@@ -17,13 +24,13 @@
 - The program sets no limit on the number of pile analyses in a project, soil layers or load cases, in any plan.
 - No time limit, no watermark, no advertising and no telemetry. No account is needed, and it works offline.
 - It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing restricts commercial use.
-- A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, an AI assistant connector, and a free trial of every Pro feature.
-- Pro features include driven precast pretensioned piles and steel H-piles, user-defined tabular p-y curves, pushover capacity curves, the AI Assistant, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs a StruTrix Studio subscription or trial). Pro pricing has not been announced.
-- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. From the program's next update it is sold by our merchant of record, which takes the payment; every Pro feature is free to try first.
+- A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, worked examples opened as your own copy, an AI assistant connector, and a free trial of every Pro feature.
+- Pro features include driven precast pretensioned piles and steel H-piles, directly embedded wood and steel poles, user-defined tabular p-y curves, pushover capacity curves, parametric and Monte Carlo studies, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs a StruTrix Studio subscription or trial).
+- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. Once sales open it is sold by our merchant of record, which takes the payment; every Pro feature is free to try first.
 
 ## Pages
 
-- [Home](https://www.piletrix.com/): what the program does, the three pile systems, the plans, and what is coming soon
+- [Home](https://www.piletrix.com/): what the program does, the four pile systems, the Pro features and the plans
 - [Features](https://www.piletrix.com/features/): the engineering in detail, the validation, and what it does not do
 - [Pricing](https://www.piletrix.com/pricing/): the free, signed-in and Pro plans compared, and questions answered
 - [What's new](https://www.piletrix.com/whats-new/): every release in the Microsoft Store, newest first

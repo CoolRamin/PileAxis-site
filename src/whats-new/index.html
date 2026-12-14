@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>What's new — PileTrix Studio</title>
-<meta name="description" content="What each release of PileTrix Studio brings, newest first: a pile's head loads read from a StruTrix Studio structure, the PDF submittal report free for everyone, AI assistants that run what-if analyses on your computer, and more." />
+<meta name="description" content="What each release of PileTrix Studio brings, newest first: directly embedded wood and steel poles, parametric and Monte Carlo studies, your own AI assistant in place of the AI Assistant window, a pile's head loads read from a StruTrix Studio structure, the PDF submittal report free for everyone, AI assistants that run what-if analyses on your computer, and more." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0a0f1c" />
 <meta property="og:type" content="website" />
@@ -64,10 +64,45 @@
     <div class="container">
       <div class="releases">
 
-        <article id="v12-029" class="release release--latest reveal" aria-labelledby="v12-029-title">
+        <article id="v12-055" class="release release--latest reveal" aria-labelledby="v12-055-title">
+          <div class="release__head">
+            <h2 id="v12-055-title">Version 12.055</h2>
+            <span class="badge badge--latest">Latest</span>
+            <span class="release__date">December 13, 2026</span>
+          </div>
+          <p class="release__summary">Directly embedded wood and steel poles, parametric and Monte Carlo studies, and your own AI assistant in place of the AI Assistant window.</p>
+
+          <h3>New</h3>
+          <ul class="check-list">
+            <li><strong>Directly embedded wood and steel poles</strong> <span class="badge badge--premium">Pro</span> &mdash; a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. <a href="/#poles">More</a></li>
+            <li><strong>Parametric and Monte Carlo studies</strong> <span class="badge badge--premium">Pro</span> &mdash; sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. <a href="/#studies">More</a></li>
+            <li><strong>Your own AI assistant, in place of the AI Assistant window</strong> &mdash; connect the assistant you already use, such as Claude: with your permission it reads the pile analysis open on your computer and its results (each case's equilibrium audit in full, and the pushover results you have run), runs changed versions on copies of your project with PileTrix Studio's own analysis, and proposes one that only you can apply. It also searches the User's Manual and the engineering papers behind the methods. <a href="/#connect">See how</a></li>
+            <li><strong>Worked examples</strong> <span class="badge badge--account">Free account</span> &mdash; Browse Projects lists examples you open as your own copy, kept in one of your own jobs.</li>
+            <li><strong>File &gt; Open Model File</strong> &mdash; a pile analysis your AI assistant wrote to a file opens as a new project, checked by the program's own rules, with a progress window and Cancel.</li>
+            <li><strong>Notices that fade</strong> &mdash; a short line at the foot of the workspace says what just happened: a save, a finished run and its verdict, results out of date.</li>
+          </ul>
+
+          <h3>Results that change</h3>
+          <ul class="check-list">
+            <li>A shaft in net axial tension is checked with the lower concrete shear strength of ACI 318-25 Table 22.5.5.1, where it had kept the strength of a shaft with no axial load.</li>
+            <li>A voided prestressed pile's shear strength is worked on the width of its walls, not its full width.</li>
+            <li>A state past the soil's ultimate capacity and far displaced fails the equilibrium audit, for every pile type, and turns its lamp red.</li>
+          </ul>
+
+          <h3>Improved</h3>
+          <ul class="check-list">
+            <li>The title bar names a cloud project's job and model, and Browse Projects is the one way to open a cloud project.</li>
+            <li>In SI units the Pushover chart reads in millimetres and kilonewtons.</li>
+            <li>A project file is replaced whole when saved, so a failed save leaves the earlier file intact.</li>
+            <li>The software the program is built on is updated, the Microsoft Store package carrying the .NET runtime that corrects a published security weakness; Help &gt; About &gt; Third-party notices lists each component with its license.</li>
+          </ul>
+
+          <p class="release__meta">In the Microsoft Store as version 12.0.55.0. The User's Manual's section 10.2 describes directly embedded poles, sections 7.13 and 7.14 the studies (with tutorials in 13.3 and 13.4), and sections 11.7 to 11.9 your own AI assistant. It lists every correction since 12.029 in its version history.</p>
+        </article>
+
+        <article id="v12-029" class="release reveal" aria-labelledby="v12-029-title">
           <div class="release__head">
             <h2 id="v12-029-title">Version 12.029</h2>
-            <span class="badge badge--latest">Latest</span>
             <span class="release__date">November 7, 2026</span>
           </div>
           <p class="release__summary">A pile's head loads read from a StruTrix Studio structure, and the User's Manual rearranged.</p>

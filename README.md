@@ -2,12 +2,12 @@
 
 **PileTrix Studio** (formerly PileAxis) is professional Windows software by RamisoftSolutions for the analysis of a single
 deep foundation element under combined axial and lateral loads in layered soil: drilled shafts and caissons, driven
-precast pretensioned concrete piles and driven steel H-piles. It solves the p-y response coupled with the axial t-z and
+precast pretensioned concrete piles, driven steel H-piles and directly embedded wood and steel poles. It solves the p-y response coupled with the axial t-z and
 Q-z response for every load combination, checks the section to ACI 318-25 or AISC 360-22, and audits the soil's
 mobilization and the global equilibrium independently. Drilled-shaft analysis is free, with no limit on model size or time
 and no account required.
 
-**Latest version: 12.029 (November 7, 2026).** [Website](https://www.piletrix.com/) ·
+**Latest version: 12.055 (December 13, 2026).** [Website](https://www.piletrix.com/) ·
 [Features](https://www.piletrix.com/features/) · [What's new](https://www.piletrix.com/whats-new/) ·
 [Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9N0QPQL17F66)
 
@@ -32,16 +32,29 @@ and no account required.
 - **Loads from StruTrix Studio** (Pro, with a StruTrix Studio subscription or trial): a load case reads its head loads from
   one support of a StruTrix Studio structure saved in the same cloud job, under a combination or a basic load case, in the
   plane chosen, and reads the latest saved version before every run.
+- **Directly embedded wood and steel poles** (Pro): a utility pole set in a backfilled hole as its own foundation, its
+  taper followed node by node; ASCE MOP 161's three backfill cases; the pole checked along its embedment by ASCE MOP 141
+  (wood) or ASCE/SEI 48-19 (steel); its capacity ratio against the soil's factored ultimate resistance; groundline deflection
+  and rotation limits on Service cases; a load at a height turned into groundline loads; and Find Embedment, the least
+  embedment that passes.
 - **Pushover capacity curves** (Pro) to failure: first yield, plastic hinges and curvature ductility.
+- **Parametric and Monte Carlo studies** (Pro): one or two inputs swept as a curve or a heat map; or uncertain inputs given
+  distributions, sampled by Latin Hypercube, with the probability of exceeding a ratio of 1 or a deflection limit, a
+  sensitivity ranking and lognormal fragility curves. Every combination or trial is a full analysis, run in parallel.
 - **Reports**: the governing report, CSV export and the PDF submittal report (free; the firm's name and logo on it Pro).
 - **Cloud and AI** (free account): cloud projects in jobs shared with FoundaTrix Studio and StruTrix Studio, version
-  history, a recycle bin, and a connector through which your own AI assistant creates pile analyses from a geotechnical
-  report and runs what-if analyses that only you apply.
+  history, a recycle bin, worked examples opened as your own copy, and a connector through which your own AI assistant
+  (Claude, for one) creates pile analyses from a geotechnical report, reads the open analysis and its results, and runs
+  what-if analyses on your computer that only you apply. A model it writes to a file opens with File > Open Model File.
 
-## New in version 12.029
+## New in version 12.055
 
-- Loads > From StruTrix Studio: a pile's head loads read from a StruTrix Studio structure saved in the same cloud job.
-- The User's Manual rearranged in seventeen sections, with a pictured tutorial.
+- Directly embedded wood and steel poles (Pro).
+- Parametric and Monte Carlo studies for every engineer with Pro.
+- Your own AI assistant in place of the program's AI Assistant window, retired in 12.033.
+- Worked examples in Browse Projects, File > Open Model File, and notices that fade.
+- Results that change: a shaft in net axial tension takes ACI 318-25 Table 22.5.5.1's lower concrete shear strength, and a
+  voided prestressed pile's shear is worked on its walls.
 
 Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 [What's new](https://www.piletrix.com/whats-new/) page.
@@ -51,6 +64,14 @@ Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 - **Can PileTrix Studio read pile head loads from a structural analysis?** Yes: since version 12.029 a load case reads them
   from a StruTrix Studio structure's support reactions in the same cloud job (Pro, with a StruTrix Studio subscription or
   trial of your own).
+- **Does PileTrix Studio design directly embedded poles?** Yes, since version 12.042 (in the Store with 12.055): wood and
+  steel utility poles set in a backfilled hole, with ASCE MOP 161's backfill cases, the pole checked by ASCE MOP 141 or
+  ASCE/SEI 48-19, movement limits and an embedment search (Pro). The pole's design above the ground is outside it.
+- **Can it run parametric or probabilistic studies?** Yes: parametric sweeps and Monte Carlo studies with fragility curves,
+  for every engineer with Pro.
+- **Does it have an AI assistant?** It works with the one you already use: an AI assistant connected to your cloud projects
+  creates pile analyses from a geotechnical report and, with your permission, reads and runs the analysis open on your
+  computer and proposes changes that only you apply. The program's own AI Assistant window was retired in version 12.033.
 - **Does it analyse pile groups?** It analyses a single pile; a pile in a group is analysed with AASHTO's group
   p-multipliers per row position.
 - **Is it free?** The drilled shaft's coupled lateral and axial analysis, the built-in p-y soil models, the ACI 318-25
@@ -68,7 +89,8 @@ the public place to report a bug in the program or ask for a feature: see
 
 **With every Store release**, update together: a new card on top of `src/whats-new/index.html`, the same notes on top of
 [CHANGELOG.md](CHANGELOG.md), this README's "Latest version", "What PileTrix Studio does", "New in version" and "Common
-questions", `src/llms.txt`, and the repository's GitHub description and topics where the headline features change. AI
+questions", `src/llms.txt` (its "Latest version"), the home page's announce bar and JSON-LD `softwareVersion`, the sitemap's
+`lastmod` of the pages changed, and the repository's GitHub description and topics where the headline features change. AI
 search tools read this README as the program's description, so a feature missing here reads to them as a feature the
 program lacks.
 
@@ -94,8 +116,8 @@ source: no engine code, no project files, no cloud configuration, no build outpu
 
 | Path | File | What it is |
 |---|---|---|
-| `/` | `src/index.html` | Home: what the program does, the three pile systems, the free checks, Pro, head loads from StruTrix Studio (`#structure-link`), the AI Assistant, what is coming soon, plans, download, support |
-| `/features/` | `src/features/index.html` | The engineering in detail: methods, soil models, axial capacity, section checks, head loads from StruTrix Studio (`#structure-link`), driven piles, audits, limits, validation, references |
+| `/` | `src/index.html` | Home: what the program does, the four pile systems, the free checks, Pro (driven piles `#driven`, directly embedded poles `#poles`, pushover), head loads from StruTrix Studio (`#structure-link`), your own AI assistant (`#connect`), parametric and Monte Carlo studies (`#studies`), plans, download, support |
+| `/features/` | `src/features/index.html` | The engineering in detail: methods, soil models, axial capacity, section checks, head loads from StruTrix Studio (`#structure-link`), driven piles, directly embedded poles (`#poles`), pushover, studies (`#studies`), the report, the cloud, your own AI assistant (`#connect`), audits, limits, validation, references |
 | `/pricing/` | `src/pricing/index.html` | Free, signed in, and Pro, with a comparison table and questions |
 | `/whats-new/` | `src/whats-new/index.html` | Release notes, newest first: one card per Microsoft Store release, from the Store's own "What's new" text |
 | `/support/` | `src/support/index.html` | Where to report a bug, ask for a feature or write privately |
@@ -137,9 +159,13 @@ presentation attributes only.
 - No connection details of the AI-assistant connector (no address, no client id) anywhere.
 - Fictional project, client and site names only in any picture or example.
 
-## Pictures still to replace
+## Pictures
 
-There are **no real screenshots of PileTrix Studio yet**. Every product picture is a clean SVG placeholder drawn to look like
+Real captures, from the User's Manual's own tutorial pictures (`LateralPile.UI/ManualImages` in the program's repository, fictional projects, the dark theme), cropped to the chart and saved as WebP: `src/images/screens/parametric-heatmap.webp` (Home `#studies`, Features `#studies`; section 13.3's heat map) and `src/images/screens/monte-carlo-fragility.webp` (the same places; section 13.4's fragility curve). Choose pictures of the model and of results drawn on it, never a table of numbers.
+
+### Placeholders still to replace
+
+The other product pictures are clean SVG placeholders drawn to look like
 the program's dark theme, inside a `.shot` frame whose bar stands in for the window's caption. Replace each with a real
 capture when one exists:
 
@@ -154,7 +180,7 @@ capture when one exists:
 | `src/images/screens/pdf-report.svg` | Home, Features `#report` | Two or three pages of the PDF report on the app's background (never a PDF reader's window) |
 | `src/images/screens/py-curve.svg` | Home | The tabular p-y curve editor with its points and curve |
 | `src/images/screens/project-map.svg` | Home | A cloud project's map with its piles and a site-boundary attachment (fictional coordinates) |
-| `src/images/screens/ai-assistant.svg` | Home `#assistant`, Features `#assistant` | The AI Assistant window answering why a case governs, with a citation |
+| `src/images/screens/embedded-poles.svg` | Home `#poles`, Features `#poles` | Not a screenshot to replace: an illustration of a wood pole in tamped native soil and a steel pole in concrete backfill (MOP 161's cases i and ii), each loaded at a height (2026-12-13, 12.055); `src/images/types/type-pole.svg` is its pile-system card |
 | `src/images/screens/assistant-geotech.svg` | Home `#connect`, Features `#connect` | Not a screenshot to replace: a generic assistant reading a geotechnical report (fictional "Mill Creek Overpass", boring B-2) and creating a pile analysis with its five-layer soil profile, saved unrun, with the tool names the endpoint really exposes (2026-10-20, PileTrix Studio 12.019 and later) |
 | `src/images/screens/assistant-whatif.svg` | Home `#connect`, Features `#connect` | Not a screenshot to replace: a generic assistant's conversation running two what-if versions of a pile on the engineer's computer, and the proposal in PileTrix Studio's Assistant Requests pane with Apply and Decline (2026-10-20, PileTrix Studio 12.022; FoundaTrix Studio's site has its footing twin) |
 

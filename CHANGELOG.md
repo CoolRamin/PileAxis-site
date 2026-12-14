@@ -3,6 +3,34 @@
 Every release of PileTrix Studio in the Microsoft Store, newest first. The same notes are on the website at
 https://www.piletrix.com/whats-new/, which is the authoritative copy; this file mirrors it for readers of this repository.
 
+## Version 12.055 (December 13, 2026)
+
+Directly embedded wood and steel poles, parametric and Monte Carlo studies, and your own AI assistant in place of the AI Assistant window.
+
+### New
+
+- **Directly embedded wood and steel poles** (Pro) — a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. [More](https://www.piletrix.com/#poles)
+- **Parametric and Monte Carlo studies** (Pro) — sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. [More](https://www.piletrix.com/#studies)
+- **Your own AI assistant, in place of the AI Assistant window** — connect the assistant you already use, such as Claude: with your permission it reads the pile analysis open on your computer and its results (each case's equilibrium audit in full, and the pushover results you have run), runs changed versions on copies of your project with PileTrix Studio's own analysis, and proposes one that only you can apply. It also searches the User's Manual and the engineering papers behind the methods. [See how](https://www.piletrix.com/#connect)
+- **Worked examples** (free account) — Browse Projects lists examples you open as your own copy, kept in one of your own jobs.
+- **File > Open Model File** — a pile analysis your AI assistant wrote to a file opens as a new project, checked by the program's own rules, with a progress window and Cancel.
+- **Notices that fade** — a short line at the foot of the workspace says what just happened: a save, a finished run and its verdict, results out of date.
+
+### Results that change
+
+- A shaft in net axial tension is checked with the lower concrete shear strength of ACI 318-25 Table 22.5.5.1, where it had kept the strength of a shaft with no axial load.
+- A voided prestressed pile's shear strength is worked on the width of its walls, not its full width.
+- A state past the soil's ultimate capacity and far displaced fails the equilibrium audit, for every pile type, and turns its lamp red.
+
+### Improved
+
+- The title bar names a cloud project's job and model, and Browse Projects is the one way to open a cloud project.
+- In SI units the Pushover chart reads in millimetres and kilonewtons.
+- A project file is replaced whole when saved, so a failed save leaves the earlier file intact.
+- The software the program is built on is updated, the Microsoft Store package carrying the .NET runtime that corrects a published security weakness; Help > About > Third-party notices lists each component with its license.
+
+In the Microsoft Store as version 12.0.55.0. The User's Manual's section 10.2 describes directly embedded poles, sections 7.13 and 7.14 the studies (with tutorials in 13.3 and 13.4), and sections 11.7 to 11.9 your own AI assistant. It lists every correction since 12.029 in its version history.
+
 ## Version 12.029 (November 7, 2026)
 
 A pile's head loads read from a StruTrix Studio structure, and the User's Manual rearranged.
