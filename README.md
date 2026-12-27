@@ -7,7 +7,7 @@ Q-z response for every load combination, checks the section to ACI 318-25 or AIS
 mobilization and the global equilibrium independently. Drilled-shaft analysis is free, with no limit on model size or time
 and no account required.
 
-**Latest version: 12.055 (December 13, 2026).** [Website](https://www.piletrix.com/) ·
+**Latest version: 12.063 (December 27, 2026).** [Website](https://www.piletrix.com/) ·
 [Features](https://www.piletrix.com/features/) · [What's new](https://www.piletrix.com/whats-new/) ·
 [Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9N0QPQL17F66)
 
@@ -47,14 +47,14 @@ and no account required.
   (Claude, for one) creates pile analyses from a geotechnical report, reads the open analysis and its results, and runs
   what-if analyses on your computer that only you apply. A model it writes to a file opens with File > Open Model File.
 
-## New in version 12.055
+## New in version 12.063
 
-- Directly embedded wood and steel poles (Pro).
-- Parametric and Monte Carlo studies for every engineer with Pro.
-- Your own AI assistant in place of the program's AI Assistant window, retired in 12.033.
-- Worked examples in Browse Projects, File > Open Model File, and notices that fade.
-- Results that change: a shaft in net axial tension takes ACI 318-25 Table 22.5.5.1's lower concrete shear strength, and a
-  voided prestressed pile's shear is worked on its walls.
+- Results that change, so run saved projects again: sand's lateral resistance between about one and five diameters down, the
+  stress in a layered soil, a drilled shaft's side friction in clay by the 2018 edition of the FHWA drilled shaft manual, and
+  a pile's tip, which no longer resists being pulled up.
+- A clay states the test its strength came from (CIUC, UU or UC), and a sand with a blow count whether it is clean or silty.
+- Since version 12.061: wood poles by ANSI O5.1-2017, Pro projects saved to a file on your computer, New opening a project at
+  once, and cloud saves that show their progress.
 
 Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 [What's new](https://www.piletrix.com/whats-new/) page.

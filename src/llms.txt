@@ -16,7 +16,7 @@
 
 ## Latest version
 
-Version 12.055 (December 13, 2026): directly embedded wood and steel poles, parametric and Monte Carlo studies, and your own AI assistant in place of the AI Assistant window.
+Version 12.063 (December 27, 2026; Microsoft Store package 12.0.63.0): results change, so run saved projects again. The resistance of sand between about one and five diameters, the stress in layered soil and a drilled shaft's side friction in clay (the FHWA drilled shaft manual's 2018 edition) corrected or updated, and a pile's tip no longer resists uplift.
 
 ## Free, with no limits
 

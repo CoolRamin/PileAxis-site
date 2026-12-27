@@ -3,6 +3,43 @@
 Every release of PileTrix Studio in the Microsoft Store, newest first. The same notes are on the website at
 https://www.piletrix.com/whats-new/, which is the authoritative copy; this file mirrors it for readers of this repository.
 
+## Version 12.063 (December 27, 2026)
+
+The soil response corrected and brought to the latest FHWA manual. Results change: run your saved projects again.
+
+### Results that change
+
+- **Run saved projects again.** In sand, a pile's lateral resistance between about one and five diameters down had read up to a quarter too high.
+- Under cyclic loading, sand's coefficients follow the published chart.
+- **In a layered soil**, the stress at a depth is the weight of the soil actually above it, with or without a water table, and a sand's stiffness is taken at its actual depth.
+- **A pile's tip no longer resists being pulled up.** A pull greater than the side friction and the weight fails, and the program says the pile pulls out.
+- **A drilled shaft's side friction in clay** follows the 2018 edition of the FHWA's drilled shaft manual: higher in soft clay, up to a quarter lower in stiff.
+- Axial results move slightly everywhere, the most in short shafts through layered soil.
+
+### New
+
+- **cu Test** on the Soil tab states whether a clay's strength is from a CIUC, UU or UC test, and **Gradation** whether a sand with a blow count is clean or silty. Existing layers read CIUC and Clean.
+
+In the Microsoft Store as version 12.0.63.0.
+
+## Version 12.061 (December 21, 2026)
+
+Wood poles by ANSI O5.1-2017, projects opened at once, and Pro projects saved to your own computer.
+
+### New
+
+- **Wood poles follow ANSI O5.1-2017** (Pro) — Western red cedar is a species of its own, class 10 is offered, and a Custom species takes the dimension table you choose.
+- **A project holding Pro content saves to a file on your computer** with an active Pro subscription, with everything in it. Opened without Pro, it opens without that content, says what was left out, and is never saved over.
+- **New opens a project at once.** Its name, client, site and scope go in Edit Project… whenever you like: the same whole form for a project in the cloud or a file.
+
+### Improved
+
+- A save to the cloud shows its progress and can be cancelled, so a large project saves reliably.
+- Delete from Cloud deletes the open project's design, never a whole job.
+- The Monte Carlo histogram's count axis starts at zero, the inputs table shows each layer's name in full, and a screen reader reads every field by its label.
+
+In the Microsoft Store as version 12.0.61.0.
+
 ## Version 12.055 (December 13, 2026)
 
 Directly embedded wood and steel poles, parametric and Monte Carlo studies, and your own AI assistant in place of the AI Assistant window.
