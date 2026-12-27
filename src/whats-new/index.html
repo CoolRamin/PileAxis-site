@@ -30,7 +30,8 @@
       <nav aria-label="Primary">
         <ul class="nav__links">
           <li><a href="/features/">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/" aria-current="page">What's new</a></li>
           <li><a href="/support/">Support</a></li>
@@ -70,16 +71,17 @@
             <span class="badge badge--latest">Latest</span>
             <span class="release__date">December 27, 2026</span>
           </div>
-          <p class="release__summary">The soil response corrected and brought to the latest FHWA manual. Results change: run your saved projects again.</p>
+          <p class="release__summary">Sand and layered soil modelled more closely, and drilled shafts in clay by FHWA's 2018 manual. Projects saved by an earlier version give updated results when you run them again.</p>
 
-          <h3>Results that change</h3>
+          <h3>Improved</h3>
           <ul class="check-list">
-            <li><strong>Run saved projects again.</strong> In sand, a pile's lateral resistance between about one and five diameters down had read up to a quarter too high.</li>
-            <li>Under cyclic loading, sand's coefficients follow the published chart.</li>
-            <li><strong>In a layered soil</strong>, the stress at a depth is the weight of the soil actually above it, with or without a water table, and a sand's stiffness is taken at its actual depth.</li>
-            <li><strong>A pile's tip no longer resists being pulled up.</strong> A pull greater than the side friction and the weight fails, and the program says the pile pulls out.</li>
+            <li><strong>Sand follows the published p-y curves more closely.</strong> Its lateral resistance between about one and five diameters down is up to a quarter lower than in earlier versions, so a pile that relies on that depth can deflect more.</li>
+            <li><strong>Cyclic loading in sand</strong> follows the published chart too.</li>
+            <li><strong>Layered soil is read layer by layer.</strong> The stress at a depth is the weight of the soil actually above it, with or without a water table, and a sand's stiffness is taken at its actual depth. Lateral deflections can move either way.</li>
             <li><strong>A drilled shaft's side friction in clay</strong> follows the 2018 edition of the FHWA's drilled shaft manual: higher in soft clay, up to a quarter lower in stiff.</li>
-            <li>Axial results move slightly everywhere, the most in short shafts through layered soil.</li>
+            <li><strong>Uplift is carried by side friction and weight alone.</strong> The tip no longer adds to it, and the program says when a pile pulls out.</li>
+            <li><strong>Axial results</strong> move slightly everywhere, the most in short shafts through layered soil.</li>
+            <li><strong>Your saved projects open as before.</strong> Run each one again before you rely on its results, lateral and axial.</li>
           </ul>
 
           <h3>New</h3>
@@ -123,8 +125,8 @@
 
           <h3>New</h3>
           <ul class="check-list">
-            <li><strong>Directly embedded wood and steel poles</strong> <span class="badge badge--premium">Pro</span> &mdash; a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. <a href="/#poles">More</a></li>
-            <li><strong>Parametric and Monte Carlo studies</strong> <span class="badge badge--premium">Pro</span> &mdash; sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. <a href="/#studies">More</a></li>
+            <li><strong>Directly embedded wood and steel poles</strong> <span class="badge badge--premium">Pro</span> &mdash; a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. <a href="/pro/#poles">More</a></li>
+            <li><strong>Parametric and Monte Carlo studies</strong> <span class="badge badge--premium">Pro</span> &mdash; sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. <a href="/pro/#studies">More</a></li>
             <li><strong>Your own AI assistant, in place of the AI Assistant window</strong> &mdash; connect the assistant you already use, such as Claude: with your permission it reads the pile analysis open on your computer and its results (each case's equilibrium audit in full, and the pushover results you have run), runs changed versions on copies of your project with PileTrix Studio's own analysis, and proposes one that only you can apply. It also searches the User's Manual and the engineering papers behind the methods. <a href="/#connect">See how</a></li>
             <li><strong>Worked examples</strong> <span class="badge badge--account">Free account</span> &mdash; Browse Projects lists examples you open as your own copy, kept in one of your own jobs.</li>
             <li><strong>File &gt; Open Model File</strong> &mdash; a pile analysis your AI assistant wrote to a file opens as a new project, checked by the program's own rules, with a progress window and Cancel.</li>
@@ -158,7 +160,7 @@
 
           <h3>New</h3>
           <ul class="check-list">
-            <li><strong>Loads &gt; From StruTrix Studio</strong> <span class="badge badge--premium">Pro</span> &mdash; a load case reads its head loads from one support of a StruTrix Studio structure saved in the project's cloud job, under one of the structure's load combinations or one of its basic load cases, in the plane you choose: along X, along Y, or both, one load case in each. The latest saved version of the structure is read before every run, and you are told when it has changed. A Pro feature of PileTrix Studio; it needs your own StruTrix Studio subscription or trial as well. <a href="/#structure-link">How it works</a></li>
+            <li><strong>Loads &gt; From StruTrix Studio</strong> <span class="badge badge--premium">Pro</span> &mdash; a load case reads its head loads from one support of a StruTrix Studio structure saved in the project's cloud job, under one of the structure's load combinations or one of its basic load cases, in the plane you choose: along X, along Y, or both, one load case in each. The latest saved version of the structure is read before every run, and you are told when it has changed. A Pro feature of PileTrix Studio; it needs your own StruTrix Studio subscription or trial as well. <a href="/pro/#structure-link">How it works</a></li>
           </ul>
 
           <h3>Improved</h3>
@@ -281,7 +283,8 @@
         <h2>Product</h2>
         <ul>
           <li><a href="/features/">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/#download">Download</a></li>

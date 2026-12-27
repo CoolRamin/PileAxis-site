@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Verification: results beside published examples | PileTrix Studio</title>
+<meta name="description" content="PileTrix Studio's results beside worked examples from the FHWA pile and drilled shaft manuals, RUS, ASCE and PCI, and 160 runs of an independent p-y program, with every difference shown." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0a0f1c" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="PileTrix Studio" />
+<meta property="og:url" content="https://www.piletrix.com/verification/" />
+<meta property="og:title" content="Verification of PileTrix Studio" />
+<meta property="og:description" content="Pile deflections, moments, axial resistance and pole embedments beside the published answers, with every difference shown." />
+<link rel="canonical" href="https://www.piletrix.com/verification/" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="/styles.css" />
+<script src="/site.js" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="/" aria-label="PileTrix Studio home">
+      <img class="brand__mark" src="/images/pileaxis-mark.svg" alt="" width="34" height="34" />
+      <span class="brand__name">PileTrix <span>Studio</span></span>
+    </a>
+    <div class="nav__menu" id="site-menu">
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/" aria-current="page">Verification</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
+          <li><a href="/support/">Support</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <a class="icon-btn" href="https://github.com/CoolRamin/PileAxis-site" target="_blank" rel="noopener" aria-label="PileTrix Studio on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="btn btn--primary btn--sm" href="/#download">Download free</a>
+      </div>
+    </div>
+    <button class="icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero on-dark" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Verification</p>
+      <h1 id="page-title">The numbers, beside the answers already published.</h1>
+      <p>Pile software has to show its work. Here PileTrix Studio&rsquo;s results stand next to worked examples from the FHWA&rsquo;s pile and drilled shaft manuals, the Rural Utilities Service, ASCE and PCI, measured on the engine of version 12.063.</p>
+      <ul class="stat-strip" aria-label="How closely the results match the published answers">
+        <li class="stat reveal"><span class="stat__value">66 of 66</span><span class="stat__label">Published values met within 1%. The largest difference is 0.7%.</span></li>
+        <li class="stat reveal"><span class="stat__value">0.2%</span><span class="stat__label">The furthest a pile&rsquo;s largest moment stands from FHWA&rsquo;s own, over all sixteen loads of its bridge abutment example.</span></li>
+        <li class="stat reveal"><span class="stat__value">160 runs</span><span class="stat__label">Of an independent p-y program, on poles and shafts in four layered soils: head deflections agree within 1.2%.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="container">
+      <ul>
+        <li><a href="#lateral">Lateral</a></li>
+        <li><a href="#axial">Axial</a></li>
+        <li><a href="#poles-sections">Poles and sections</a></li>
+        <li><a href="#runs">Independent runs</a></li>
+        <li><a href="#differences">Where it stops</a></li>
+        <li><a href="#guards">How a wrong answer is caught</a></li>
+        <li><a href="#standing">Where it stands</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== Lateral ===================== -->
+  <section id="lateral" aria-labelledby="lateral-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Lateral response</p>
+        <h2 id="lateral-title">Deflection, moment and p-y curves.</h2>
+        <p>A bridge abutment&rsquo;s H-pile in four sand layers as FHWA solves it, the sand curves of an earlier FHWA manual point by point, and an elastic pile with an exact answer.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">PileTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Bridge abutment H-pile in layered sand: FHWA-NHI-16-064, Section D.14, Tables D-20 and D-21</th></tr>
+            <tr><th scope="row">Front row, 20 kips</th><td>Head deflection, in.</td><td>0.249</td><td>0.248</td><td>0.5%</td></tr>
+            <tr><th scope="row">Front row, 20 kips</th><td>Largest moment, kip-ft</td><td>95.5</td><td>95.5</td><td>0.0%</td></tr>
+            <tr><th scope="row">Front row, 40 kips</th><td>Head deflection, in.</td><td>0.553</td><td>0.551</td><td>0.3%</td></tr>
+            <tr><th scope="row">Front row, 40 kips</th><td>Largest moment, kip-ft</td><td>203.1</td><td>203.4</td><td>0.2%</td></tr>
+            <tr><th scope="row">Front row, 55 kips</th><td>Head deflection, in.</td><td>0.841</td><td>0.838</td><td>0.4%</td></tr>
+            <tr><th scope="row">Front row, 55 kips</th><td>Largest moment, kip-ft</td><td>294.5</td><td>294.8</td><td>0.1%</td></tr>
+            <tr><th scope="row">Front row, 60 kips</th><td>Head deflection, in.</td><td>0.953</td><td>0.950</td><td>0.3%</td></tr>
+            <tr><th scope="row">Front row, 60 kips</th><td>Largest moment, kip-ft</td><td>327.3</td><td>327.6</td><td>0.1%</td></tr>
+            <tr><th scope="row">Second row, 20 kips</th><td>Head deflection, in.</td><td>0.320</td><td>0.318</td><td>0.6%</td></tr>
+            <tr><th scope="row">Second row, 20 kips</th><td>Largest moment, kip-ft</td><td>104.7</td><td>104.6</td><td>0.1%</td></tr>
+            <tr><th scope="row">Second row, 40 kips</th><td>Head deflection, in.</td><td>0.727</td><td>0.724</td><td>0.3%</td></tr>
+            <tr><th scope="row">Second row, 40 kips</th><td>Largest moment, kip-ft</td><td>225.1</td><td>225.3</td><td>0.1%</td></tr>
+            <tr><th scope="row">Second row, 55 kips</th><td>Head deflection, in.</td><td>1.151</td><td>1.143</td><td>0.7%</td></tr>
+            <tr><th scope="row">Second row, 55 kips</th><td>Largest moment, kip-ft</td><td>331.4</td><td>331.2</td><td>0.0%</td></tr>
+            <tr><th scope="row">Second row, 60 kips</th><td>Head deflection, in.</td><td>1.315</td><td>1.307</td><td>0.6%</td></tr>
+            <tr><th scope="row">Second row, 60 kips</th><td>Largest moment, kip-ft</td><td>369.3</td><td>369.1</td><td>0.1%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Sand p-y curves, 36 in. pile: FHWA-SA-91-048, Part I</th></tr>
+            <tr><th scope="row">Example 2, y = 0.05 in.</th><td>Soil resistance p, lb/in.</td><td>370.940</td><td>370.940</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2, y = 0.15 in.</th><td>Soil resistance p, lb/in.</td><td>1,093.652</td><td>1,093.651</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2, y = 0.30 in.</th><td>Soil resistance p, lb/in.</td><td>1,413.062</td><td>1,413.061</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2, y = 0.60 in.</th><td>Soil resistance p, lb/in.</td><td>1,825.758</td><td>1,825.758</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 2, y = 1.35 in.</th><td>Soil resistance p, lb/in.</td><td>2,669.421</td><td>2,669.421</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3, y = 0.05 in.</th><td>Soil resistance p, lb/in.</td><td>90.000</td><td>90.000</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3, y = 0.15 in.</th><td>Soil resistance p, lb/in.</td><td>228.027</td><td>228.027</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3, y = 0.30 in.</th><td>Soil resistance p, lb/in.</td><td>279.114</td><td>279.114</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3, y = 0.60 in.</th><td>Soil resistance p, lb/in.</td><td>341.646</td><td>341.646</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3, y = 1.35 in.</th><td>Soil resistance p, lb/in.</td><td>466.197</td><td>466.197</td><td>0.0%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Elastic beam on elastic springs: Het&eacute;nyi (1946), closed form</th></tr>
+            <tr><th scope="row">Long pile</th><td>Head deflection, in.</td><td>0.02854</td><td>0.02857</td><td>0.1%</td></tr>
+            <tr><th scope="row">60 ft pile</th><td>Head deflection, in.</td><td>0.02857</td><td>0.02857</td><td>0.0%</td></tr>
+            <tr><th scope="row">Long pile</th><td>Largest moment, kip-ft</td><td>54.22</td><td>54.15</td><td>0.1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="verify-note reveal">FHWA prints sixteen loads for the abutment pile. Over all of them the deflections agree within 0.7% and the moments within 0.2%; the four shown for each row include the furthest apart. An H-pile is a Pro feature; a drilled shaft is free to compare.</p>
+    </div>
+  </section>
+
+  <!-- ===================== Axial ===================== -->
+  <section id="axial" class="alt-band" aria-labelledby="axial-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Axial resistance</p>
+        <h2 id="axial-title">Side friction, base and toe.</h2>
+        <p>Drilled shafts by both editions of FHWA&rsquo;s manual, and a driven pile by its Nordlund, Thurman and Tomlinson methods.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">PileTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Drilled shaft in clay and sand: FHWA-NHI-18-024 (GEC-10, 2018)</th></tr>
+            <tr><th scope="row">Example 10-1<small>Silty sand, above water</small></th><td>Side friction, psf</td><td>837</td><td>834</td><td>0.3%</td></tr>
+            <tr><th scope="row">Example 10-1<small>Silty sand, below water</small></th><td>Side friction, psf</td><td>2,248</td><td>2,234</td><td>0.6%</td></tr>
+            <tr><th scope="row">Example 10-2<small>Clay</small></th><td>Strength, UU converted to CIUC, psf</td><td>2,571</td><td>2,571</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 10-2</th><td>Adhesion factor &alpha;</td><td>0.44</td><td>0.440</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 10-2</th><td>Side friction, psf</td><td>1,131</td><td>1,131</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 10-2</th><td>Side resistance, kips</td><td>479.7</td><td>479.7</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 10-3<small>Clay</small></th><td>Base resistance, ksf</td><td>23.1</td><td>23.1</td><td>0.2%</td></tr>
+            <tr><th scope="row">Example 10-3</th><td>Base resistance, kips</td><td>453.6</td><td>454.4</td><td>0.2%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Drilled shaft in sand and rock: FHWA-NHI-10-016 (GEC-10, 2010)</th></tr>
+            <tr><th scope="row">Example 13-3<small>Rock socket</small></th><td>Side friction, psf</td><td>16,279</td><td>16,282</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 13-3</th><td>Base resistance, psf</td><td>313,200</td><td>313,200</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 13-4<small>Silty sand, below 7.5 ft</small></th><td>Coefficient &beta;</td><td>1.13</td><td>1.129</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 13-4</th><td>Side friction, psf</td><td>1,632</td><td>1,630</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 13-4<small>Top 7.5 ft</small></th><td>Coefficient &beta;</td><td>1.38</td><td>1.384</td><td>0.3%</td></tr>
+            <tr><th scope="row">Example 13-4</th><td>Side friction, psf</td><td>581</td><td>581</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 13-4</th><td>Base resistance, ksf</td><td>57.6</td><td>57.6</td><td>0.0%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Driven pile by Nordlund, Thurman and Tomlinson: FHWA-SA-98-074, Appendix D</th></tr>
+            <tr><th scope="row">Example 1<small>12 in. precast pile</small></th><td>Coefficient K<sub>&delta;</sub></td><td>1.51</td><td>1.51</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Correction factor C<sub>F</sub></td><td>0.9015</td><td>0.9015</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Coefficient &alpha;<sub>t</sub></td><td>0.722</td><td>0.722</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Bearing factor N&prime;<sub>q</sub></td><td>110.4</td><td>110.4</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Limiting toe resistance, ksf</td><td>268.60</td><td>268.60</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1</th><td>Shaft resistance to 9.99 ft, kips</td><td>13.94</td><td>13.93</td><td>0.1%</td></tr>
+            <tr><th scope="row">Example 1<small>Above water</small></th><td>Toe resistance, kips</td><td>95.55</td><td>95.55</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 1<small>Below water</small></th><td>Toe resistance, kips</td><td>164.47</td><td>164.47</td><td>0.0%</td></tr>
+            <tr><th scope="row">Example 3<small>Steel pile in clay</small></th><td>Adhesion, psf</td><td>732.5</td><td>732.3</td><td>0.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="verify-note reveal">FHWA rounds the coefficient &beta; to two digits before it multiplies, which is most of the difference in the silty sands. The program carries every digit.</p>
+    </div>
+  </section>
+
+  <!-- ===================== Poles and sections ===================== -->
+  <section id="poles-sections" aria-labelledby="poles-sections-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Poles and precast piles</p>
+        <h2 id="poles-sections-title">Embedment, taper and section properties.</h2>
+        <p>The depth two 35 kip poles need, a wood pole&rsquo;s diameters from its class, and the properties PCI tabulates for its standard piles.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--dense">
+          <thead>
+            <tr><th scope="col">Example</th><th scope="col">Quantity</th><th scope="col">Published</th><th scope="col">PileTrix Studio</th><th scope="col">Difference</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th colspan="5" scope="colgroup">Directly embedded pole: RUS Bulletin 1724E-205, Exhibit B</th></tr>
+            <tr><th scope="row">Dry sand<small>35 kips at 60 ft</small></th><td>Embedment, ft</td><td>20.0 to 20.2</td><td>20.15</td><td>in range</td></tr>
+            <tr><th scope="row">Four layers<small>35 kips at 60 ft</small></th><td>Embedment, ft</td><td>21.1 to 21.2</td><td>21.06</td><td>0.2%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Wood pole, 75 ft class H1: ASCE MOP 141, Appendix B</th></tr>
+            <tr><th scope="row">Taper</th><td>Diameter, in. per ft</td><td>0.122</td><td>0.1222</td><td>0.2%</td></tr>
+            <tr><th scope="row">Tip</th><td>Diameter, in.</td><td>9.23</td><td>9.23</td><td>0.0%</td></tr>
+            <tr><th scope="row">Groundline</th><td>Diameter, in.</td><td>17.24</td><td>17.24</td><td>0.0%</td></tr>
+            <tr class="group"><th colspan="5" scope="colgroup">Precast pile sections: PCI RP-156-25, Table 3.1a</th></tr>
+            <tr><th scope="row">14 in. square</th><td>Area, in.<sup>2</sup></td><td>196</td><td>196</td><td>0.0%</td></tr>
+            <tr><th scope="row">14 in. square</th><td>Moment of inertia, in.<sup>4</sup></td><td>3,201</td><td>3,201</td><td>0.0%</td></tr>
+            <tr><th scope="row">20 in. square, hollow</th><td>Area, in.<sup>2</sup></td><td>305</td><td>305</td><td>0.0%</td></tr>
+            <tr><th scope="row">20 in. square, hollow</th><td>Moment of inertia, in.<sup>4</sup></td><td>12,615</td><td>12,615</td><td>0.0%</td></tr>
+            <tr><th scope="row">24 in. octagon</th><td>Area, in.<sup>2</sup></td><td>477</td><td>477</td><td>0.0%</td></tr>
+            <tr><th scope="row">24 in. octagon</th><td>Moment of inertia, in.<sup>4</sup></td><td>18,180</td><td>18,161</td><td>0.1%</td></tr>
+            <tr><th scope="row">22 in. octagon, hollow</th><td>Area, in.<sup>2</sup></td><td>268</td><td>268</td><td>0.1%</td></tr>
+            <tr><th scope="row">22 in. octagon, hollow</th><td>Moment of inertia, in.<sup>4</sup></td><td>11,440</td><td>11,421</td><td>0.2%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="verify-note reveal">The bulletin&rsquo;s trials bracket each embedment between two depths, so the range is printed. The drilled shaft&rsquo;s own section is checked by hand calculation: the pure axial strength of a 7 ft shaft with 32 No. 14 bars, 22,919 kips, and its shear with 200 kips of axial load, 726.9 kips, both as the program gives them.</p>
+    </div>
+  </section>
+
+  <!-- ===================== Independent runs ===================== -->
+  <section id="runs" class="spotlight on-dark" aria-labelledby="runs-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Another program</p>
+        <h2 id="runs-title">Beside an independent p-y program.</h2>
+        <p>A worked example is one case. To cover many, the same poles and shafts were solved in PileTrix Studio and in an independent p-y program, in four layered soil columns, each pushed to head deflections from 0.25 to 1.00 in.</p>
+      </div>
+      <ul class="stat-strip" aria-label="Agreement with an independent program">
+        <li class="stat reveal"><span class="stat__value">32 poles</span><span class="stat__label">20 and 24 in. embedded wood poles, 18 ft deep. Head deflections and largest moments both within 0.6%.</span></li>
+        <li class="stat reveal"><span class="stat__value">128 shafts</span><span class="stat__label">84 to 144 in. drilled shafts, 35 ft deep, with free and fixed heads. Head deflections within 1.2%, largest moments within 0.6%.</span></li>
+        <li class="stat reveal"><span class="stat__value">12.063</span><span class="stat__label">The version these runs helped refine: sand now follows the published p-y curves more closely between about one and five diameters down.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== Differences ===================== -->
+  <section id="differences" class="alt-band" aria-labelledby="differences-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Said plainly</p>
+        <h2 id="differences-title">Where the comparison stops.</h2>
+        <p>A published example is a check, not proof of every case. These are the places to weigh for yourself.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal"><h3>No lateral case in rock</h3><p>The weak and strong rock p-y curves are checked against their own equations, not against a published pile. Weigh a rock-socketed pile&rsquo;s deflections accordingly.</p></div>
+        <div class="card reveal"><h3>A pole table that runs deeper</h3><p>One column of ASCE MOP 141&rsquo;s Table E-1 gives embedments 3 to 7% deeper than Brinch Hansen&rsquo;s method as the RUS bulletin works it. The program follows the bulletin.</p></div>
+        <div class="card reveal"><h3>Layers integrated finely</h3><p>In four layers the bulletin&rsquo;s hand trials give 21.1 to 21.2 ft of embedment. The program adds the soil&rsquo;s resistance in smaller steps and finds 21.06 ft.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Guards ===================== -->
+  <section id="guards" aria-labelledby="guards-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Audits and tests</p>
+        <h2 id="guards-title">How a wrong answer is caught.</h2>
+        <p>The first of these runs in the program, on every load case you solve. The others are rules a build must keep, or its automated tests fail.</p>
+      </div>
+      <div class="card-grid">
+        <div class="card reveal"><h3>Every solution returns its load</h3><p>A separate calculation adds up the soil&rsquo;s resistance along the pile and must find the force and the moment that were applied, the P-delta moment included. Its result is one of the three status lights.</p></div>
+        <div class="card reveal"><h3>Close to buckling, still exact</h3><p>A column under nine tenths of its buckling load must follow its closed form, which tests the axial load&rsquo;s share of the bending where it matters most.</p></div>
+        <div class="card reveal"><h3>A layer cut in two changes nothing</h3><p>Splitting a soil layer into two of the same soil, or lowering a water table that is already below the pile, must leave the answer as it was.</p></div>
+        <div class="card reveal"><h3>A stiffer base never softens the pile</h3><p>Raising the stiffness at the tip must never let the head move further.</p></div>
+        <div class="card reveal"><h3>Capacity does not depend on the guess</h3><p>The pushover curve of a pile must come out the same whatever lateral load its load case holds.</p></div>
+        <div class="card reveal"><h3>The same study twice</h3><p>A Monte Carlo study run again with the same seed must draw the same trials, on one core or on all of them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Standing ===================== -->
+  <section id="standing" class="alt-band" aria-labelledby="standing-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Plainly</p>
+        <h2 id="standing-title">What pile software has to do, and where PileTrix Studio stands.</h2>
+        <p>What it does today, what is a Pro feature, and what it does not do. The <a href="/features/#limits">features page</a> lists every limit.</p>
+      </div>
+      <div class="compare-wrap reveal">
+        <table class="compare compare--text">
+          <thead>
+            <tr><th scope="col">Requirement</th><th scope="col">Status</th><th scope="col">What the program does</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Lateral response in layered soil</th><td><span class="badge badge--free">Free</span></td><td>Eight built-in p-y models, a water table, the Georgiadis correction between layers and AASHTO p-multipliers, with the axial load&rsquo;s P-delta moment and the section&rsquo;s cracked stiffness.</td></tr>
+            <tr><th scope="row">Axial response and capacity</th><td><span class="badge badge--free">Free</span></td><td>t-z and Q-z springs solved with the lateral response; drilled shafts by FHWA&rsquo;s GEC-10. Driven piles by GEC-12 are a Pro feature.</td></tr>
+            <tr><th scope="row">Concrete section design</th><td><span class="badge badge--free">Free</span></td><td>Drilled shafts to ACI 318-25: the interaction diagram and shear. Rectangular sections without prestress are not supported.</td></tr>
+            <tr><th scope="row">Driven piles</th><td><span class="badge badge--premium">Pro</span></td><td>Precast pretensioned concrete to ACI 318-25 and steel H-piles to AISC 360-22. Driving stresses are limits for information; a wave-equation analysis is made elsewhere.</td></tr>
+            <tr><th scope="row">Embedded utility poles</th><td><span class="badge badge--premium">Pro</span></td><td>Wood to ASCE MOP 141 and steel to ASCE/SEI 48-19, along the embedment. The pole above the ground is designed elsewhere.</td></tr>
+            <tr><th scope="row">Rock</th><td><span class="badge badge--free">Free</span></td><td>Weak and strong rock p-y curves and rock sockets&rsquo; side and base resistance. No published lateral case in rock is reproduced on this page.</td></tr>
+            <tr><th scope="row">Load combinations</th><td><span class="badge badge--plain">Not offered</span></td><td>You enter each combination and mark it service or strength; the program does not write them from a code. With Pro they can be read from a StruTrix Studio structure.</td></tr>
+            <tr><th scope="row">Capacity to failure</th><td><span class="badge badge--premium">Pro</span></td><td>Pushover curves, parametric studies, and Monte Carlo studies with fragility curves.</td></tr>
+            <tr><th scope="row">Pile groups</th><td><span class="badge badge--plain">Not offered</span></td><td>One pile, with the p-multiplier you enter. A rigid cap on several piles is analysed in FoundaTrix Studio, on PileTrix Studio&rsquo;s own pile analyses.</td></tr>
+            <tr><th scope="row">Liquefaction and dynamic response</th><td><span class="badge badge--plain">Not offered</span></td><td>Lateral spreading, time-history response and bending about both axes at once are outside the scope.</td></tr>
+            <tr><th scope="row">Traceable calculations</th><td><span class="badge badge--free">Free</span></td><td>A PDF report with the inputs, the profiles, the checks and the equilibrium audit, and a manual that gives every equation. Free, and it adds no watermark.</td></tr>
+            <tr><th scope="row">Other countries&rsquo; codes</th><td><span class="badge badge--plain">Not offered</span></td><td>The design follows United States standards. Eurocode, AS/NZS and other national codes are not offered.</td></tr>
+            <tr><th scope="row">Record of use</th><td><span class="badge badge--plain">New</span></td><td>In the Microsoft Store since October 2026, so it does not yet have a long record of use. That is why its evidence is published here.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Questions ===================== -->
+  <section id="questions" aria-labelledby="questions-title">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <p class="eyebrow">Questions</p>
+        <h2 id="questions-title">Is it ready for real work?</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>Can PileTrix Studio be used for real pile design?</summary>
+          <div><p>Yes, within its scope. It is professional software for practising engineers: a single pile, bending in one plane, in soil whose layers and strengths you state. As with any program, the engineer stays responsible for the model, the loads and the results.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Who worked the examples?</summary>
+          <div><p>Their publishers did: the Federal Highway Administration, the Rural Utilities Service, ASCE and PCI. The comparisons are ours. None of those publishers has reviewed or endorsed the program.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Why did results change in version 12.063?</summary>
+          <div><p>The independent runs above helped refine it. Sand now follows the published p-y curves more closely, which lowers its lateral resistance by up to a quarter at some depths; layered soil is read layer by layer; and a drilled shaft&rsquo;s side friction in clay follows the 2018 edition of FHWA&rsquo;s manual. Lateral and axial results both move, so run a saved project again before you rely on it: <a href="/whats-new/#v12-063">what changed</a>.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Why are the two numbers not always identical?</summary>
+          <div><p>A worked example rounds as it goes, or reads a chart, where the program carries every digit. The published value is printed here as the source prints it.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Can I repeat a comparison myself?</summary>
+          <div><p>Yes, and it is the best test there is. The drilled shaft, its soil, its section and the PDF report are free, with no account. The driven piles and the poles are Pro features, open for 30 days from your first sign-in. The manual&rsquo;s section 8.3 gives the inputs.</p></div>
+        </details>
+        <details class="reveal">
+          <summary>Is it a student or educational program?</summary>
+          <div><p>No. It is the same professional program in every plan. The free part has no limit on model size or time and adds no watermark to the report, and nothing restricts commercial use.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight" aria-label="Engineering responsibility">
+    <div class="container">
+      <div class="callout reveal" role="note">
+        <svg class="callout__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 2.5 18a2 2 0 0 0 1.7 3h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg>
+        <div>
+          <h3>Whose comparisons these are</h3>
+          <p>These comparisons are RamisoftSolutions' own. A published example checks the program on that example, and does not establish that a model represents a site: results must be reviewed by a licensed engineer before they are relied on in a stamped submittal. See the <a href="/terms/">terms of use</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="closing-title">
+    <div class="container closing reveal">
+      <h2 id="closing-title">Run a pile you already know the answer to.</h2>
+      <p>Download PileTrix Studio free from the Microsoft Store, with no account, and check it against a case you trust.</p>
+      <div class="cta-row">
+        <a class="btn btn--primary btn--lg" href="/#download">Download free</a>
+        <a class="btn btn--ghost btn--lg" href="/features/">See the features</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="/" aria-label="PileTrix Studio home">
+          <img class="brand__mark" src="/images/pileaxis-mark.svg" alt="" width="34" height="34" />
+          <span class="brand__name">PileTrix <span>Studio</span></span>
+        </a>
+        <p>Lateral and axial analysis of piles and drilled shafts in layered soil, for Windows. A <a class="company-link" href="https://www.ramisoftsolutions.com/" target="_blank" rel="noopener">RamisoftSolutions</a> product.</p>
+        <p class="sibling">Also from RamisoftSolutions: <a href="https://www.foundatrix.com/" target="_blank" rel="noopener">FoundaTrix Studio</a>, analysis and design of rigid foundations of any shape, and <a href="https://www.strutrix.com/" target="_blank" rel="noopener">StruTrix Studio</a>, structural analysis and steel design of three-dimensional frames. One account signs in to all three.</p>
+      </div>
+      <div class="footer__col">
+        <h2>Product</h2>
+        <ul>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/whats-new/">What's new</a></li>
+          <li><a href="/#download">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Support</h2>
+        <ul>
+          <li><a href="/support/">Help and contact</a></li>
+          <li><a href="https://github.com/CoolRamin/PileAxis-site/issues/new?template=bug_report.yml" target="_blank" rel="noopener">Report a bug</a></li>
+          <li><a href="https://github.com/CoolRamin/PileAxis-site/issues/new?template=feature_request.yml" target="_blank" rel="noopener">Request a feature</a></li>
+          <li><a href="mailto:admin@ramisoftsolutions.com">Email us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of use</a></li>
+          <li><a href="/terms/#refunds">Refund policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 <a class="company-link" href="https://www.ramisoftsolutions.com/" target="_blank" rel="noopener">RamisoftSolutions</a> &middot; Built and maintained in California, United States</span>
+      <div class="footer__social">
+        <a class="icon-btn" href="https://github.com/CoolRamin/PileAxis-site" target="_blank" rel="noopener" aria-label="PileTrix Studio on GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
+        </a>
+        <a class="icon-btn" href="https://www.linkedin.com/company/ramisoftsolutions/" target="_blank" rel="noopener" aria-label="RamisoftSolutions on LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTopBtn" class="scroll-top" type="button" aria-label="Back to top" title="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M6 11l6-6 6 6"/></svg>
+</button>
+
+</body>
+</html>

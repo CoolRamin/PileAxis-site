@@ -5,16 +5,17 @@ https://www.piletrix.com/whats-new/, which is the authoritative copy; this file 
 
 ## Version 12.063 (December 27, 2026)
 
-The soil response corrected and brought to the latest FHWA manual. Results change: run your saved projects again.
+Sand and layered soil modelled more closely, and drilled shafts in clay by FHWA's 2018 manual. Projects saved by an earlier version give updated results when you run them again.
 
-### Results that change
+### Improved
 
-- **Run saved projects again.** In sand, a pile's lateral resistance between about one and five diameters down had read up to a quarter too high.
-- Under cyclic loading, sand's coefficients follow the published chart.
-- **In a layered soil**, the stress at a depth is the weight of the soil actually above it, with or without a water table, and a sand's stiffness is taken at its actual depth.
-- **A pile's tip no longer resists being pulled up.** A pull greater than the side friction and the weight fails, and the program says the pile pulls out.
+- **Sand follows the published p-y curves more closely.** Its lateral resistance between about one and five diameters down is up to a quarter lower than in earlier versions, so a pile that relies on that depth can deflect more.
+- **Cyclic loading in sand** follows the published chart too.
+- **Layered soil is read layer by layer.** The stress at a depth is the weight of the soil actually above it, with or without a water table, and a sand's stiffness is taken at its actual depth. Lateral deflections can move either way.
 - **A drilled shaft's side friction in clay** follows the 2018 edition of the FHWA's drilled shaft manual: higher in soft clay, up to a quarter lower in stiff.
-- Axial results move slightly everywhere, the most in short shafts through layered soil.
+- **Uplift is carried by side friction and weight alone.** The tip no longer adds to it, and the program says when a pile pulls out.
+- **Axial results** move slightly everywhere, the most in short shafts through layered soil.
+- **Your saved projects open as before.** Run each one again before you rely on its results, lateral and axial.
 
 ### New
 
@@ -46,8 +47,8 @@ Directly embedded wood and steel poles, parametric and Monte Carlo studies, and 
 
 ### New
 
-- **Directly embedded wood and steel poles** (Pro) — a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. [More](https://www.piletrix.com/#poles)
-- **Parametric and Monte Carlo studies** (Pro) — sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. [More](https://www.piletrix.com/#studies)
+- **Directly embedded wood and steel poles** (Pro) — a pole set in a backfilled hole as its own foundation: the pole's taper followed node by node, ASCE MOP 161's three backfill cases, the pole checked along its embedment by ASCE MOP 141 or ASCE/SEI 48-19, its capacity ratio against the soil's factored ultimate resistance, your movement limits on Service cases, a load at a height turned into groundline loads, and Find Embedment for the least embedment that passes. [More](https://www.piletrix.com/pro/#poles)
+- **Parametric and Monte Carlo studies** (Pro) — sweep one or two inputs as a curve or a heat map, or give the uncertain inputs a distribution and read the probabilities, the inputs that drive the result and fragility curves. Each is a full analysis, run on every core. Two tutorials with pictures of the program are in the User's Manual. [More](https://www.piletrix.com/pro/#studies)
 - **Your own AI assistant, in place of the AI Assistant window** — connect the assistant you already use, such as Claude: with your permission it reads the pile analysis open on your computer and its results (each case's equilibrium audit in full, and the pushover results you have run), runs changed versions on copies of your project with PileTrix Studio's own analysis, and proposes one that only you can apply. It also searches the User's Manual and the engineering papers behind the methods. [See how](https://www.piletrix.com/#connect)
 - **Worked examples** (free account) — Browse Projects lists examples you open as your own copy, kept in one of your own jobs.
 - **File > Open Model File** — a pile analysis your AI assistant wrote to a file opens as a new project, checked by the program's own rules, with a progress window and Cancel.
@@ -74,7 +75,7 @@ A pile's head loads read from a StruTrix Studio structure, and the User's Manual
 
 ### New
 
-- **Loads > From StruTrix Studio** (Pro) — a load case reads its head loads from one support of a StruTrix Studio structure saved in the project's cloud job, under one of the structure's load combinations or one of its basic load cases, in the plane you choose: along X, along Y, or both, one load case in each. The latest saved version of the structure is read before every run, and you are told when it has changed. A Pro feature of PileTrix Studio; it needs your own StruTrix Studio subscription or trial as well. [How it works](https://www.piletrix.com/#structure-link)
+- **Loads > From StruTrix Studio** (Pro) — a load case reads its head loads from one support of a StruTrix Studio structure saved in the project's cloud job, under one of the structure's load combinations or one of its basic load cases, in the plane you choose: along X, along Y, or both, one load case in each. The latest saved version of the structure is read before every run, and you are told when it has changed. A Pro feature of PileTrix Studio; it needs your own StruTrix Studio subscription or trial as well. [How it works](https://www.piletrix.com/pro/#structure-link)
 
 ### Improved
 

@@ -4,14 +4,14 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Features — PileTrix Studio</title>
-<meta name="description" content="What PileTrix Studio computes for drilled shafts, precast pretensioned piles, steel H-piles and directly embedded poles: coupled p-y and axial analysis, nine soil models, ACI 318-25 and AISC 360-22 section checks, FHWA axial capacity, soil and equilibrium audits, head loads read from a StruTrix Studio structure, pushover, parametric and Monte Carlo studies and the PDF report. Drilled shafts are free, with no limit on model size or time." />
+<meta name="description" content="The engineering behind PileTrix Studio: coupled p-y and axial analysis in layered soil, eight soil models, ACI 318-25 section strength, FHWA axial capacity, soil and equilibrium checks, and every limit." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0a0f1c" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="PileTrix Studio" />
 <meta property="og:url" content="https://www.piletrix.com/features/" />
 <meta property="og:title" content="PileTrix Studio features: the engineering in detail" />
-<meta property="og:description" content="Coupled lateral and axial pile analysis, ACI 318-25 and AISC 360-22 section checks, FHWA axial capacity, independent soil and equilibrium audits, driven piles, embedded poles, pushover, studies and the report." />
+<meta property="og:description" content="The engineering behind PileTrix Studio: coupled p-y and axial analysis in layered soil, eight soil models, ACI 318-25 section strength, FHWA axial capacity, soil and equilibrium checks, and every limit." />
 <link rel="canonical" href="https://www.piletrix.com/features/" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="stylesheet" href="/styles.css" />
@@ -30,7 +30,8 @@
       <nav aria-label="Primary">
         <ul class="nav__links">
           <li><a href="/features/" aria-current="page">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/support/">Support</a></li>
@@ -56,10 +57,10 @@
     <div class="container">
       <p class="eyebrow">Features</p>
       <h1 id="page-title">The engineering, in detail.</h1>
-      <p>What PileTrix Studio computes for a drilled shaft, a precast pretensioned pile or a steel H-pile, the methods and standards it follows, how it has been checked, and where it stops. The built-in manual explains every method and equation so you can verify the results yourself.</p>
+      <p>What PileTrix Studio computes for a pile, the documents it follows, and where it stops. The built-in manual gives every method with its equations and its reference.</p>
       <div class="cta-row">
         <a class="btn btn--primary" href="/#download">Download free</a>
-        <a class="btn btn--secondary" href="/pricing/">Compare plans</a>
+        <a class="btn btn--secondary" href="/verification/">See the verification</a>
       </div>
     </div>
   </section>
@@ -73,21 +74,18 @@
         <li><a href="#axial">Axial</a></li>
         <li><a href="#section">Section</a></li>
         <li><a href="#checks">Checks</a></li>
-        <li><a href="#structure-link">From StruTrix</a></li>
-        <li><a href="#driven">Driven piles</a></li>
-        <li><a href="#poles">Poles</a></li>
-        <li><a href="#pushover">Pushover</a></li>
-        <li><a href="#studies">Studies</a></li>
+        <li><a href="#loads">Loads</a></li>
+        <li><a href="#data">Data</a></li>
         <li><a href="#report">Report</a></li>
         <li><a href="#cloud">Cloud</a></li>
         <li><a href="#connect">Your AI</a></li>
+        <li><a href="#pro">Pro</a></li>
         <li><a href="#limits">Limits</a></li>
         <li><a href="#validation">Validation</a></li>
         <li><a href="#references">References</a></li>
       </ul>
     </div>
   </nav>
-
   <!-- ===================== Pile systems ===================== -->
   <section id="types" class="alt-band" aria-labelledby="types-title">
     <div class="container">
@@ -117,9 +115,9 @@
         </li>
         <li class="type-card reveal">
           <div class="type-card__art"><img src="/images/types/type-pole.svg" width="260" height="170" alt="" loading="lazy" /></div>
-          <span class="badge badge--premium">Pro &middot; New</span>
+          <span class="badge badge--premium">Pro</span>
           <h3>Directly embedded pole</h3>
-          <p>A wood or steel utility pole set in a backfilled hole, tapered along its embedment. The pole checked to ASCE MOP 141 or ASCE/SEI 48-19; the backfill by ASCE MOP 161's cases. <a href="#poles">More</a></p>
+          <p>A wood or steel utility pole set in a backfilled hole, tapered along its embedment. The pole checked to ASCE MOP 141 or ASCE/SEI 48-19; the backfill by ASCE MOP 161's cases. <a href="/pro/#poles">More</a></p>
         </li>
       </ul>
     </div>
@@ -129,13 +127,20 @@
   <section id="analysis" aria-labelledby="analysis-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Analysis &middot; Free</p>
+        <p class="eyebrow">Analysis</p>
         <h2 id="analysis-title">Lateral and axial response, solved together.</h2>
         <p>The pile is a beam on nonlinear soil springs: p-y springs for the lateral response, t-z springs along the shaft and a Q-z spring at the tip for the axial response, solved together so the axial load's effect on bending is carried through.</p>
       </div>
+      <figure class="shot wide-shot reveal">
+        <div class="shot__frame">
+          <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Results &middot; Service Profiles</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
+          <div class="shot__body"><img src="/images/screens/service-profiles.webp" width="1212" height="696" loading="lazy" alt="PileTrix Studio's Service Profiles: the lateral deflection and the soil reaction along the shaft under one service combination, the reaction changing at each soil layer." /></div>
+        </div>
+        <figcaption><strong>Deflection and soil reaction</strong> of a 60 in. shaft under a service combination, the reaction stepping at each soil layer.</figcaption>
+      </figure>
       <div class="spec-grid">
         <div class="spec-card reveal">
-          <div class="spec-card__head"><p class="card__kicker">Numerical method</p><span class="badge badge--free">Free</span></div>
+          <div class="spec-card__head"><p class="card__kicker">Numerical method</p></div>
           <h3>A layered p-y solver</h3>
           <ul class="check-list">
             <li>The coupled axial and lateral formulation of Naik and Peyrot for piles and caissons in layered soil</li>
@@ -146,7 +151,7 @@
           </ul>
         </div>
         <div class="spec-card reveal">
-          <div class="spec-card__head"><p class="card__kicker">Boundary conditions</p><span class="badge badge--free">Free</span></div>
+          <div class="spec-card__head"><p class="card__kicker">Boundary conditions</p></div>
           <h3>Heads, tips and the axial load</h3>
           <ul class="check-list">
             <li>Free or fixed heads, with a head shear, moment and axial load per combination</li>
@@ -156,7 +161,7 @@
           </ul>
         </div>
         <div class="spec-card spec-card--wide reveal">
-          <div class="spec-card__head"><p class="card__kicker">Every run reports</p><span class="badge badge--free">Free</span></div>
+          <div class="spec-card__head"><p class="card__kicker">Every run reports</p></div>
           <h3>The whole pile, for every load combination</h3>
           <ul class="check-list">
             <li>Profiles of deflection, bending moment, shear and soil reaction, and of settlement, axial force and unit skin friction, along the whole embedment</li>
@@ -174,15 +179,15 @@
     <div class="container">
       <div class="feature-row reveal">
         <div class="feature-row__text">
-          <p class="eyebrow">Soil &middot; Free</p>
-          <h3 id="soil-title">Nine soil models, layer by layer, under a water table.</h3>
+          <p class="eyebrow">Soil</p>
+          <h2 id="soil-title">Eight soil models and your own, layer by layer, under a water table.</h2>
           <p>Each layer takes its own model and parameters, and a soil profile drawn to scale beside the grid shows the column the solver sees.</p>
           <ul class="check-list">
             <li><strong>Soft clay</strong>, Matlock (1970)</li>
             <li><strong>Stiff clay below the water table</strong>, Reese, Cox and Koop (1975)</li>
             <li><strong>Stiff clay above the water table</strong>, Welch and Reese (1972)</li>
-            <li><strong>Sand</strong>, Reese, Cox and Koop (1974), the full piecewise curve</li>
-            <li><strong>API sand</strong>, API RP 2A-WSD, with its static and cyclic factor</li>
+            <li><strong>Sand</strong>, Reese, Cox and Koop (1974), the full piecewise curve, static or cyclic</li>
+            <li><strong>API sand</strong>, API RP 2A-WSD, static or cyclic</li>
             <li><strong>Weak rock</strong>, Reese (1997); <strong>strong rock</strong> (vuggy limestone), FHWA-NHI-10-016</li>
             <li><strong>Linear elastic</strong> soil, and <strong>your own tabular p-y curves</strong> <span class="badge badge--premium">Pro</span></li>
             <li>The Georgiadis (1983) correction at layer interfaces, and AASHTO group p-multipliers per pile</li>
@@ -192,7 +197,7 @@
         <figure class="shot">
           <div class="shot__frame">
             <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Soil &middot; Layers and profile</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/soil-profile.svg" width="1200" height="760" loading="lazy" alt="Illustration of the Soil tab: six layers in a grid with their models and parameters, beside a coloured soil profile with a water table and the pile drawn through it." /></div>
+            <div class="shot__body"><img src="/images/screens/soil-profile.webp" width="1240" height="716" loading="lazy" alt="PileTrix Studio's Soil tab: five layers of clay and sand in a grid with their p-y models and strengths, a water table at 10 ft, and beside them the soil profile drawn to scale in colour." /></div>
           </div>
         </figure>
       </div>
@@ -231,6 +236,7 @@
           <h3>Per geomaterial, for compression and uplift</h3>
           <ul class="check-list">
             <li>Distinct ASD or LRFD factors by soil type and by compression or uplift, filled from FHWA presets in one click</li>
+            <li>In uplift the tip gives no resistance: the side friction and the weight hold the pile, and a greater pull is reported as pulled out</li>
             <li>The FHWA driven-pile static-analysis factors for driven piles <span class="badge badge--premium">Pro</span></li>
             <li>The soil capacity checked against the resistance-factored capacity on every combination</li>
           </ul>
@@ -244,8 +250,8 @@
     <div class="container">
       <div class="feature-row feature-row--flip reveal">
         <div class="feature-row__text">
-          <p class="eyebrow">Section strength &middot; Free</p>
-          <h3 id="section-title">ACI 318-25 on a Mander-confined fiber section.</h3>
+          <p class="eyebrow">Section strength</p>
+          <h2 id="section-title">ACI 318-25 on a Mander-confined fiber section.</h2>
           <p>A drilled shaft's section is checked at every node for every strength combination, and its stiffness follows the cracking the loads cause.</p>
           <ul class="check-list">
             <li><strong>Axial force and moment:</strong> a full interaction diagram from a fiber section confined by the Mander, Priestley and Park model</li>
@@ -258,7 +264,7 @@
         <figure class="shot">
           <div class="shot__frame">
             <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Results &middot; Interaction</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/interaction.svg" width="1200" height="760" loading="lazy" alt="Illustration of the Interaction sub-tab: the axial force and moment strength envelope of a drilled shaft with the demand at every node plotted inside it, the governing node circled, and its values listed beside the chart." /></div>
+            <div class="shot__body"><img src="/images/screens/interaction.webp" width="1212" height="696" loading="lazy" alt="PileTrix Studio's Interaction chart: the axial force and moment strength envelope of a 60 in drilled shaft, with the governing demand of four strength combinations plotted well inside it and each one's ratio in the legend." /></div>
           </div>
         </figure>
       </div>
@@ -269,7 +275,7 @@
   <section id="checks" aria-labelledby="checks-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Checks &middot; Free</p>
+        <p class="eyebrow">Checks</p>
         <h2 id="checks-title">Accuracy, checked from every side.</h2>
         <p>A converged residual says the solver stopped; it does not say the answer is right. Every solution is examined from the structural, the geotechnical and the numerical side.</p>
       </div>
@@ -287,7 +293,7 @@
         <div class="card reveal">
           <p class="card__kicker">Governing cases</p>
           <h3>One per kind of check</h3>
-          <p>Section strength, soil capacity, and deflection and settlement each name their own governing combination, and four status lights show the state of each at a glance.</p>
+          <p>Section strength, soil capacity, and deflection and settlement each name their own governing combination, and three status lights show the section, the soil and the equilibrium audit at a glance.</p>
         </div>
       </div>
     </div>
@@ -297,7 +303,7 @@
   <section id="loads" class="alt-band" aria-labelledby="loads-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Load cases &middot; Free</p>
+        <p class="eyebrow">Load cases</p>
         <h2 id="loads-title">Service and strength combinations, routed for you.</h2>
       </div>
       <div class="card-grid">
@@ -317,160 +323,11 @@
     </div>
   </section>
 
-  <!-- ===================== Head loads from StruTrix Studio ===================== -->
-  <section id="structure-link" aria-labelledby="structure-link-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Head loads from StruTrix Studio &middot; Pro</p>
-        <h2 id="structure-link-title">A pile's head loads, read from the structure above it.</h2>
-        <p>Where the structure is a <a href="https://www.strutrix.com/" target="_blank" rel="noopener">StruTrix Studio</a> model saved in the same cloud job, Loads &gt; From StruTrix Studio reads the reaction at one of its supports as the loads at the pile's head, under one of its load combinations or one of its basic load cases, as StruTrix Studio solved it and saved it. A Pro feature of PileTrix Studio, which needs your own StruTrix Studio subscription or trial as well.</p>
-      </div>
-      <div class="card-grid">
-        <div class="card reveal">
-          <h3>What it reads</h3>
-          <p>One support's reaction, under every solved combination (one load case each), one combination or one basic load case. A basic case is offered only where the structure's run gave it reactions of its own: a structure with a tension-only or compression-only member, or a support spring that acts one way, is read through its combinations. A combination with the seismic load effect including overstrength is not offered.</p>
-        </div>
-        <div class="card reveal">
-          <h3>The reaction, reversed</h3>
-          <p>The structure pushes back on the pile as hard as the support pushes on the structure. P is the reaction's downward force, so a support pushing the structure up by 52 kips is 52 kips of compression; V its horizontal force along the plane; M its moment bending the pile in the plane, used only when the head is free.</p>
-        </div>
-        <div class="card reveal">
-          <h3>One plane at a time</h3>
-          <p>Along the structure's X, along its Y, or both, one load case in each. The shear and moment across the plane and the torsion about the pile's axis are not carried, since a pile is analysed in one plane: read the structure in both planes where both matter.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Service and dead load, from the combination</h3>
-          <p>Service is checked for an allowable stress or service combination and for a basic load case, and unchecked for a strength combination. The dead load factor is the combination's factor on its dead load, read from its terms; for a basic load case it is 1.0 for the dead load case and 0 otherwise.</p>
-        </div>
-        <div class="card reveal">
-          <h3>It follows the structure</h3>
-          <p>Before every run, Run Analysis and Run All alike, each linked case reads its structure again. A newer saved version is read in place of the one before and you are told so, and one Undo takes it back; a save that changed nothing the run covers is noted, and the loads are said to be unchanged.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Left out by name, never guessed</h3>
-          <p>A case whose structure cannot be read, whose latest version was saved with a change its run did not cover, or that no longer finds the support or combination it reads, is left out of the run by name, and the rest of the analysis runs. A run never asks you to sign in.</p>
-        </div>
-      </div>
-      <p class="types-note reveal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
-        <span><strong>Every rule, in the manual.</strong> A linked case's P, V, M, Service and dead load factor are the structure's and cannot be typed, and Loads &gt; Unlink keeps the loads last read as typed values. The User's Manual's section 6.5 states every rule, and section 13.2 walks through an example from a building frame to a pile's load cases.</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ===================== Driven piles ===================== -->
-  <section id="driven" class="premium-band on-dark" aria-labelledby="driven-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Driven piles &middot; Pro &middot; New</p>
-        <h2 id="driven-title">Precast pretensioned concrete and steel H-piles, <span class="grad">each to its own code.</span></h2>
-        <p>A driven pile is analysed with the same coupled lateral and axial solution as a drilled shaft. What changes is the section, its check and the axial capacity: the FHWA driven-pile static methods of GEC-12 replace the drilled-shaft ones. The drilled shaft stays free.</p>
-      </div>
-      <div class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Section &middot; Driven piles</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/driven-piles.svg" width="1200" height="760" loading="lazy" alt="Illustration of three driven pile sections: a solid square precast pile with eight strands inside a square spiral, a voided octagonal precast pile with sixteen strands inside a circular spiral, and a steel HP shape with its strong axis marked, above the standards each is checked to." /></div>
-          </div>
-        </figure>
-        <div>
-          <span class="badge badge--premium">Pro</span>
-          <h3>Choose the pile type, and the rest follows.</h3>
-          <p>Pick a precast or an H-pile on the Pile tab and the Section tab offers its sections, the Soil Factors tab its FHWA preset, and the results its checks. A project that already holds a driven pile still opens and runs at any tier; choosing one for another pile needs Pro or the free trial.</p>
-          <ul class="check-list check-list--premium">
-            <li>One bending plane per analysis: for an H-pile you choose the strong or the weak axis, and its stiffness, capacity and soil-face width follow</li>
-            <li>Driving-stress limits reported for information, for comparison with a driveability analysis made elsewhere</li>
-            <li>With Pro, a project holding a driven pile saves to a local file or to the cloud</li>
-          </ul>
-        </div>
-      </div>
-      <div class="premium-grid">
-        <article class="premium-card reveal">
-          <div class="premium-card__body">
-            <span class="badge badge--premium">Precast pretensioned</span>
-            <h3>PCI square and octagonal piles</h3>
-            <p>The PCI standard pile family, solid or voided, with the strand pattern and the spiral formed to it: square around a square pile's strands, circular around an octagonal pile's ring.</p>
-            <ul class="check-list check-list--premium check-list--sm">
-              <li>Interaction diagram by strain compatibility with the ACI 318-25 stress block and unconfined concrete</li>
-              <li>Grade 270 low-relaxation strand by the Devalapura-Tadros power formula</li>
-              <li>The spiral checked against PCI's prescriptive minimum for wire size and pitch</li>
-              <li>Driving-stress limits in compression and tension, from the effective precompression</li>
-            </ul>
-            <p class="refs-inline">ACI 318-25 &middot; PCI RP-156-25 &middot; FHWA GEC-12 &sect;8.6.1</p>
-          </div>
-        </article>
-        <article class="premium-card reveal">
-          <div class="premium-card__body">
-            <span class="badge badge--premium">Steel H-pile</span>
-            <h3>AISC HP shapes, strong or weak axis</h3>
-            <p>Every HP shape with its exact AISC Shapes Database v16.0 properties, or plates of your own, with an optional corrosion allowance that thins every plate before any property is worked.</p>
-            <ul class="check-list check-list--premium check-list--sm">
-              <li>Compression by AISC 360-22 E3, the embedded length braced by the soil</li>
-              <li>Flexure by F2 and F3 about the strong axis, flange local buckling checked, or F6 about the weak axis</li>
-              <li>Shear by G2 in the web or G6 in the flanges</li>
-              <li>Combined force and moment by H1, so the ratio reads 1.0 where the unity check does</li>
-            </ul>
-            <p class="refs-inline">AISC 360-22 &middot; AISC Shapes Database v16.0 &middot; FHWA GEC-12 &sect;8.5.1</p>
-          </div>
-        </article>
-        <article class="premium-card reveal">
-          <div class="premium-card__body">
-            <span class="badge badge--premium">Axial capacity</span>
-            <h3>FHWA GEC-12, three methods</h3>
-            <p>The static-analysis methods of FHWA's driven-pile circular feed the same t-z and Q-z springs and the same soil capacity checks as a drilled shaft's.</p>
-            <ul class="check-list check-list--premium check-list--sm">
-              <li>Nordlund in sand, with Thurman's toe coefficients and Meyerhof's limiting toe resistance</li>
-              <li>The Tomlinson alpha method in clay</li>
-              <li>The beta method in either, as an alternative per material</li>
-              <li>FHWA's static-analysis resistance factors in one click</li>
-            </ul>
-            <p class="refs-inline">FHWA-NHI-16-009 (GEC-12) Ch. 7 &middot; Table 7-1</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== Directly embedded poles ===================== -->
-  <section id="poles" class="alt-band" aria-labelledby="poles-title">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Directly embedded poles &middot; Pro &middot; New in 12.055</p>
-        <h2 id="poles-title">A wood or steel pole, set in the ground as its own foundation.</h2>
-        <p>Choose a wood or a steel directly embedded pole on the Pile tab. The length analysed is the embedment and the loads are the groundline's; the pole's diameter follows its taper node by node, so the p-y curves and the stiffness are read at each node's own width.</p>
-      </div>
-      <div class="feature-row reveal">
-        <div class="feature-row__text">
-          <h3>The pole, the hole and the backfill.</h3>
-          <ul class="check-list">
-            <li><strong>Wood:</strong> Southern pine or Douglas fir by length and ANSI O5.1 class, the taper as ASCE MOP 141 Appendix B works it, or your own circumferences and strengths</li>
-            <li><strong>Steel:</strong> round, or of 16, 12, 8, 6 or 4 sides, from its groundline diameter to its butt, its wall and its plate steel</li>
-            <li><strong>Backfill:</strong> ASCE MOP 161's three cases, which you choose (the program suggests one): native soil at the pole, pole and backfill as one unit against the native soil, or the backfill alone against the pole; the axial side resistance follows the same case, and a gravel bearing pad bears on the whole hole</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Pile &middot; Directly embedded poles</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/embedded-poles.svg" width="640" height="400" loading="lazy" alt="Illustration of two directly embedded poles: a tapered wood pole in tamped native soil and a tapered steel pole in concrete backfill, each loaded horizontally at a height above the groundline, with its embedment marked below." /></div>
-          </div>
-        </figure>
-      </div>
-      <div class="card-grid">
-        <div class="card reveal"><h3>The pole's strength</h3><p>Every node checked at its own diameter: wood by ASCE MOP 141's combined stress at a 5 % exclusion limit or a strength factor you state, steel by ASCE/SEI 48-19 Chapter 5, its local buckling, combined stress and shear.</p></div>
-        <div class="card reveal"><h3>The capacity ratio</h3><p>Each case's groundline load against the pole's ultimate capacity as a rigid body, by MOP 161's limit-equilibrium approach on the analysis's own factored soil resistance, layered and wet as the soil column is.</p></div>
-        <div class="card reveal"><h3>Movement limits</h3><p>Your groundline deflection and rotation limits, read at the groundline, two-thirds of the embedment or the base, grade the Service cases and join the soil check, its lamp and the design verdict.</p></div>
-        <div class="card reveal"><h3>Find Embedment</h3><p>Runs the analysis on a half-foot step upward from 3 ft and reports the least embedment at which every case passes the soil check, the movement limits and the equilibrium audit.</p></div>
-        <div class="card reveal"><h3>A load at a height</h3><p>A horizontal load above the groundline becomes a load case of that shear and the moment it makes at the groundline.</p></div>
-        <div class="card reveal"><h3>For comparison</h3><p>The report also prints, for a wood pole, the 10 % plus 2 ft rule of thumb; Broms' ultimate lateral load in one dry layer; and Brinch Hansen's over a layered, wet column: each beside the analysis, never in its place.</p></div>
-      </div>
-    </div>
-  </section>
-
   <!-- ===================== Data ===================== -->
   <section id="data" aria-labelledby="data-title">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Data and reports &middot; Free</p>
+        <p class="eyebrow">Data</p>
         <h2 id="data-title">Your data, in the formats you already use.</h2>
       </div>
       <div class="card-grid card-grid--4">
@@ -502,92 +359,33 @@
         </div>
         <div class="card reveal">
           <h3>The manual, built in</h3>
-          <p>Help &gt; User's Manual opens the complete manual beside your work: every method, equation, assumption, limit and the validation.</p>
+          <p>Help &gt; User's Manual opens the complete manual beside your work: every method, equation, assumption and limit, and the validation.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===================== Pushover and report ===================== -->
-  <section class="premium-band on-dark" aria-labelledby="protools-title">
+
+  <!-- ===================== Report ===================== -->
+  <section id="report" class="alt-band" aria-labelledby="report-title">
     <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow eyebrow--premium">Pro</p>
-        <h2 id="protools-title">The capacity to failure, the studies around it, and <span class="grad">the report that carries it.</span></h2>
-      </div>
-      <div id="pushover" class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Analysis &middot; Pushover</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/pushover.svg" width="1200" height="760" loading="lazy" alt="Illustration of the Pushover screen: three capacity curves of head shear against head displacement, each rising to a peak and softening beyond it, with first yield, the first plastic hinge and the ultimate point marked, and the governing case's capacity, ductility and failure mode listed beside them." /></div>
-          </div>
-        </figure>
-        <div>
-          <span class="badge badge--premium">Pro</span>
-          <h3>Pushover: the full lateral capacity curve.</h3>
-          <p>For each load case the axial load is held at the case's value while the head is pushed sideways in small displacement steps, so the curve runs through its peak and down the softening branch a load-controlled push cannot reach.</p>
-          <ul class="check-list check-list--premium">
-            <li>The ultimate lateral capacity, and the reserve beyond a given design load</li>
-            <li>First yield and plastic hinges, with the depth where each forms</li>
-            <li>Curvature ductility, and whether the section or the soil fails first</li>
-            <li>The curve starts where the pile actually stands under its moment and axial load</li>
-          </ul>
-        </div>
-      </div>
-      <div id="report" class="premium-showcase premium-showcase--flip reveal">
-        <div>
-          <span class="badge badge--free">Free</span> <span class="badge badge--premium">Your firm on it: Pro</span>
-          <h3>The PDF submittal report, free for everyone.</h3>
-          <p>One PDF assembles the complete record of a run, from the cover to the references, written only from the current results. It needs no account; your firm's name and logo on it are a Pro feature.</p>
-          <ul class="check-list check-list--premium">
+      <div class="feature-row feature-row--flip reveal">
+        <div class="feature-row__text">
+          <p class="eyebrow">Report</p>
+          <h2 id="report-title">The PDF submittal report, free for everyone.</h2>
+          <p>One PDF holds the complete record of a run, from the cover to the references, written only from the current results. It needs no account and adds no watermark.</p>
+          <ul class="check-list">
             <li>Project, pile, soil, section and load case data</li>
-            <li>The governing summary for section and soil capacity, the response and ratio profiles, and the interaction diagram</li>
+            <li>The governing summary, the response and ratio profiles, and the interaction diagram</li>
             <li>The soil capacity results and the equilibrium audit, and the pushover when one has been run</li>
-            <li>Your firm's name and logo (Pro), the paper size, and the sections you choose, remembered for next time</li>
+            <li>Your paper size and the sections you choose, remembered for next time</li>
+            <li>Your firm&rsquo;s name and logo on the cover and every page <span class="badge badge--premium">Pro</span></li>
           </ul>
         </div>
         <figure class="shot">
           <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">PDF report</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/pdf-report.svg" width="1200" height="760" loading="lazy" alt="Illustration of two pages of the PDF report: a cover with a logo, the project and the governing result, and a page of response profiles with a table." /></div>
-          </div>
-        </figure>
-      </div>
-      <div id="studies" class="premium-showcase reveal">
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Parametric &middot; Heat map</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/parametric-heatmap.webp" width="542" height="552" loading="lazy" alt="PileTrix Studio's parametric heat map: the largest soil demand-to-capacity ratio over pile lengths from 30 to 46 ft and diameters from 6 to 9 ft, falling from about 1.45 for the shortest, narrowest pile to under 1.0 for the longest, widest." /></div>
-          </div>
-        </figure>
-        <div>
-          <span class="badge badge--premium">Pro &middot; New in 12.055</span>
-          <h3>Parametric study: where the design stops passing.</h3>
-          <p>Sweep one or two inputs of the active pile analysis across the values you state, and the complete analysis runs for every combination, in parallel, on a copy of your project.</p>
-          <ul class="check-list check-list--premium">
-            <li>The pile's length or diameter, the p-multiplier, a layer's strength, unit weight, k or &epsilon;<sub>50</sub>, the water table, or a load case's shear, moment or axial load</li>
-            <li>A range by start, end and step, or a list of values; up to 2,000 combinations a study</li>
-            <li>One input as a curve, two as a heat map, of the largest structural or soil ratio or the head deflection</li>
-            <li>A combination that fails to solve is marked, and the rest are kept</li>
-          </ul>
-        </div>
-      </div>
-      <div class="premium-showcase premium-showcase--flip reveal">
-        <div>
-          <span class="badge badge--premium">Pro &middot; New in 12.055</span>
-          <h3>Monte Carlo: how likely the pile is to pass.</h3>
-          <p>Give the uncertain inputs a distribution, and the complete analysis runs once for each trial, its inputs drawn by Latin Hypercube sampling so every distribution is covered evenly.</p>
-          <ul class="check-list check-list--premium">
-            <li>Normal, lognormal, uniform or triangular distributions on the pile, the soil, the water table and the loads</li>
-            <li>The mean, spread and 5th, 50th and 95th percentiles of each output, and the probability of exceeding a ratio of 1 or your deflection limit</li>
-            <li>A tornado of the inputs that drive the result, by Spearman rank correlation, with no extra runs</li>
-            <li>Fragility curves as a load grows, fitted as a lognormal curve; the same seed gives the same study</li>
-          </ul>
-        </div>
-        <figure class="shot">
-          <div class="shot__frame">
-            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Monte Carlo &middot; Fragility curve</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
-            <div class="shot__body"><img src="/images/screens/monte-carlo-fragility.webp" width="729" height="508" loading="lazy" alt="PileTrix Studio's fragility curve: the probability that the soil ratio exceeds 1.0 at load case moments from 2,000 to 6,000 kip-ft, the points of each level and a lognormal curve fitted through them, rising from nothing near 3,000 kip-ft to nearly certain at 6,000." /></div>
+            <div class="shot__bar"><img src="/favicon.svg" alt="" width="16" height="16" /><span class="shot__title">Calculation report</span><span class="shot__controls" aria-hidden="true"><span class="min"></span><span class="max"></span><span class="close"></span></span></div>
+            <div class="shot__body"><img src="/images/screens/pdf-report.webp" width="1200" height="760" loading="lazy" alt="Three pages of PileTrix Studio's PDF report: the cover, the response and ratio profiles along the pile, and the interaction diagram above the soil capacity results." /></div>
           </div>
         </figure>
       </div>
@@ -595,12 +393,12 @@
   </section>
 
   <!-- ===================== Cloud ===================== -->
-  <section id="cloud" class="alt-band" aria-labelledby="cloud-title">
+  <section id="cloud" aria-labelledby="cloud-title">
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">Cloud</p>
         <h2 id="cloud-title">Optional, never required.</h2>
-        <p>Local project files are the default and work offline without an account. Sign in when you want your projects on any computer, and the Pro tools for the work you repeat.</p>
+        <p>Local project files are the default and work offline without an account. Sign in when you want your projects on any computer, and the Pro features for the work you repeat.</p>
       </div>
       <div class="card-grid">
         <div class="card reveal"><span class="badge badge--account">Free account</span><h3>Cloud projects</h3><p>Save a project to the cloud under a job and open it on any computer you sign in on.</p></div>
@@ -618,9 +416,9 @@
     <div class="container">
       <div class="assistant reveal">
         <div class="assistant__text">
-          <p class="eyebrow">From the geotechnical report</p>
+          <p class="eyebrow">AI assistants &middot; Free account</p>
           <h2 id="connect-title">A complete pile model, soil profile included, from your geotechnical report.</h2>
-          <p>Connect an AI assistant that accepts custom MCP connectors, Claude among them, and give it the report. It reads PileTrix Studio's own description of every input first (the tab that asks it, its unit, its allowed values, whether it is required), then fills them from the boring logs and creates the pile analysis in your cloud project.</p>
+          <p>Connect an AI assistant that accepts custom MCP connectors, Claude among them, and give it the report. It reads PileTrix Studio's own description of every input, fills them from the boring logs and creates the pile analysis in your cloud project.</p>
           <ul class="check-list">
             <li>Every soil layer, top down, with the p-y model its stratum calls for and that model's own inputs: a clay's c<sub>u</sub>, a sand's &phi; and k<sub>py</sub>, a rock's q<sub>u</sub></li>
             <li>The water table, the pile and its section, and the load cases at its head</li>
@@ -640,12 +438,12 @@
         </figure>
         <div class="assistant__text">
           <p class="eyebrow">What-if on your computer</p>
-          <h2>Let it run the what-ifs. You decide what changes.</h2>
+          <h2>It runs the options. You decide what changes.</h2>
           <p>With PileTrix Studio open and you signed in, your assistant can read the pile analysis you have open, change what you asked for, and run the versions on your own computer with PileTrix Studio's own analysis. The cloud only passes the requests along; it runs nothing.</p>
           <ul class="check-list">
             <li>Off until you allow it, on each computer; every request listed in the Assistant Requests pane, with Cancel</li>
             <li>Up to eight versions at a time, each checked first and run on its own copy of your project</li>
-            <li>For each: the status lamps, the governing ratios and cases, head deflection and rotation, the largest moment and shear, the axial checks and the equilibrium audit</li>
+            <li>For each: the status lights, the governing ratios and cases, head deflection and rotation, the largest moment and shear, the axial checks and the equilibrium audit</li>
             <li>A proposal lists every change and its results beside yours; Apply puts it in place as one change that Ctrl+Z takes back</li>
           </ul>
           <p class="assistant__note">Your open project never changes unless you click Apply. The pushover, the Parametric and Monte Carlo studies and Run All are not run for an assistant: it reads the pushover results you have run, and studies a range one version at a time. The inputs read and a summary of each run go to the cloud and are kept for 24 hours; see the <a href="/privacy/">privacy policy</a>.</p>
@@ -656,14 +454,33 @@
           <p class="eyebrow">Also in your cloud</p>
           <h3>Your results explained, your projects searched, the methods cited.</h3>
           <ul class="check-list">
-            <li>It reads the results on your desk and answers from them: the status lamps' verdicts, the governing ratios with their cases and depths, each case's equilibrium audit in full, and the pushover's events and ductility</li>
+            <li>It reads the results on your desk and answers from them: the status lights' verdicts, the governing ratios with their cases and depths, each case's equilibrium audit in full, and the pushover's events and ductility</li>
             <li>It searches every project and model you can open, of all three programs, by project, history, pile inputs, distance or a description of the work</li>
             <li>It answers how PileTrix Studio works from the User's Manual, naming the sections it read, and cites the engineering papers behind the methods by document and page</li>
             <li>A model it writes to a file opens with File &gt; Open Model File, as a new project checked by the program's own rules, with a progress window and Cancel</li>
           </ul>
-          <p class="assistant__note">Searching by project and the manual need only an account; searching by a pile analysis's inputs needs Pro. Your own assistant takes the place of the AI Assistant window of versions before 12.033.</p>
+          <p class="assistant__note">Searching by project and the manual need only an account. Searching by a pile analysis's inputs needs Pro, and the engineering papers need Pro or a trial in any of the three programs. Your own assistant takes the place of the AI Assistant window of versions before 12.033.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ===================== Pro ===================== -->
+  <section id="pro" class="premium-band on-dark" aria-labelledby="pro-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow eyebrow--premium">Pro</p>
+        <h2 id="pro-title">The Pro features, each with its own section.</h2>
+        <p>More pile systems, the capacity beyond the design load, and the work around the pile. Free for 30 days from your first sign-in.</p>
+      </div>
+      <ul class="pro-links pro-links--3 reveal">
+        <li id="driven"><a href="/pro/#driven"><strong>Driven piles</strong><span>Precast pretensioned and steel H-piles, with FHWA GEC-12 axial capacity</span></a></li>
+        <li id="poles"><a href="/pro/#poles"><strong>Directly embedded poles</strong><span>Wood and steel, by ASCE MOP 161, MOP 141 and ASCE/SEI 48-19</span></a></li>
+        <li id="pushover"><a href="/pro/#pushover"><strong>Pushover</strong><span>The full lateral capacity curve of each load case</span></a></li>
+        <li id="studies"><a href="/pro/#studies"><strong>Studies</strong><span>Parametric sweeps, Monte Carlo and fragility curves</span></a></li>
+        <li id="structure-link"><a href="/pro/#structure-link"><strong>Loads from StruTrix Studio</strong><span>A structure&rsquo;s support reactions as the pile&rsquo;s head loads</span></a></li>
+        <li id="curves"><a href="/pro/#curves"><strong>Your own p-y curves</strong><span>Tabular curves, and libraries of curves and soil columns</span></a></li>
+      </ul>
     </div>
   </section>
 
@@ -673,37 +490,18 @@
       <div class="section-head reveal">
         <p class="eyebrow">Limits</p>
         <h2 id="limits-title">What it does not do, said plainly.</h2>
-        <p>So you know what still needs doing elsewhere. The user's manual lists every assumption and every limit.</p>
+        <p>So you know what still needs doing elsewhere. The user&rsquo;s manual lists every assumption and every limit.</p>
       </div>
       <div class="card-grid">
-        <div class="card reveal">
-          <h3>One pile, one plane</h3>
-          <p>A single pile bending in one plane. Simultaneous biaxial bending is not solved, and rectangular non-prestressed sections are not supported.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Groups through p-multipliers</h3>
-          <p>A pile in a group is approximated by the p-multiplier you enter; a full group interaction matrix is not solved. A rigid cap on several piles is analysed in FoundaTrix Studio, on PileTrix Studio's own pile analyses.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Static loading</h3>
-          <p>Cyclic effects enter only through the API sand model's cyclic factor. Time-history dynamic response is outside the scope.</p>
-        </div>
-        <div class="card reveal">
-          <h3>No driveability simulation</h3>
-          <p>Driving-stress limits are reported for information only; a wave-equation driveability analysis is made elsewhere.</p>
-        </div>
-        <div class="card reveal">
-          <h3>No liquefaction or lateral spreading</h3>
-          <p>Liquefaction-induced lateral spreading is outside the scope.</p>
-        </div>
-        <div class="card reveal">
-          <h3>A pole's foundation, not the pole above it</h3>
-          <p>A directly embedded pole is checked along its embedment; its design above the ground (its own wind, P-delta and the point of greatest stress above the groundline) is the pole's design, made elsewhere.</p>
-        </div>
-        <div class="card reveal">
-          <h3>Empirical p-y models</h3>
-          <p>Real soil can depart from the idealized curves; site-specific geotechnical recommendations take precedence over the models and defaults.</p>
-        </div>
+        <div class="card reveal"><h3>One pile, one plane</h3><p>A single pile bending in one plane. Bending about both axes at once is not solved, and rectangular sections without prestress are not supported.</p></div>
+        <div class="card reveal"><h3>Groups through p-multipliers</h3><p>A pile in a group is approximated by the p-multiplier you enter; the interaction of a whole group is not solved. A rigid cap on several piles is analysed in FoundaTrix Studio, on PileTrix Studio&rsquo;s own pile analyses.</p></div>
+        <div class="card reveal"><h3>Load combinations are yours</h3><p>You enter each combination, or read them from a StruTrix Studio structure with Pro. The program does not write them from a code.</p></div>
+        <div class="card reveal"><h3>Cyclic loading in sand only</h3><p>Sand layers have static and cyclic p-y curves; clay and rock layers are static. A layer made on the Soil tab is static, and a cyclic one comes from a project file or a model an AI assistant creates. Time-history response is outside the scope.</p></div>
+        <div class="card reveal"><h3>No driveability simulation</h3><p>Driving-stress limits are reported for information only; a wave-equation driveability analysis is made elsewhere.</p></div>
+        <div class="card reveal"><h3>No liquefaction or lateral spreading</h3><p>Liquefaction-induced lateral spreading is outside the scope.</p></div>
+        <div class="card reveal"><h3>A pole&rsquo;s foundation, not the pole above it</h3><p>A directly embedded pole is checked along its embedment. Its design above the ground is made elsewhere.</p></div>
+        <div class="card reveal"><h3>Empirical p-y models</h3><p>Real soil can depart from the idealized curves, and no published lateral case in rock is among the <a href="/verification/#differences">comparisons</a>. Site-specific geotechnical recommendations take precedence.</p></div>
+        <div class="card reveal"><h3>Reviewed by an engineer</h3><p>Results must be reviewed by a licensed engineer before they are relied on in a stamped submittal.</p></div>
       </div>
     </div>
   </section>
@@ -713,17 +511,15 @@
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">Validation</p>
-        <h2 id="validation-title">Pinned to published answers.</h2>
-        <p>The methods are checked against closed-form solutions, published reference examples and worked examples, each held by an automated test. The manual's validation chapter gives every case with its numbers.</p>
+        <h2 id="validation-title">Held to answers already published.</h2>
+        <p>The results are compared with the worked examples of the documents they follow, and with an independent p-y program.</p>
       </div>
       <div class="card-grid">
-        <div class="card reveal"><p class="card__kicker">Closed form</p><h3>Hetenyi (1946)</h3><p>A long elastic pile on a Winkler foundation: head deflection within 0.8 % of the closed-form value.</p></div>
-        <div class="card reveal"><p class="card__kicker">Reference examples</p><h3>Soft clay and sand</h3><p>Published reference solutions in Matlock soft clay and Reese sand: head deflection and maximum moment within 3 % in the clay, and within 10 % in the sand.</p></div>
-        <div class="card reveal"><p class="card__kicker">Field test</p><h3>Weak rock</h3><p>Reese's (1997) Islamorada load test: head deflection within 3.3 % of the value Reese reports.</p></div>
-        <div class="card reveal"><p class="card__kicker">ACI 318-25</p><h3>Section strength</h3><p>Pure axial strength within 0.04 % of the hand calculation, and shear with the axial contribution exact.</p></div>
-        <div class="card reveal"><p class="card__kicker">Models</p><h3>Mander and stiff clay</h3><p>Confined concrete across its limiting cases, and three published stiff-clay p-y curves matched point for point.</p></div>
-        <div class="card reveal"><p class="card__kicker">Driven piles</p><h3>FHWA worked examples</h3><p>Nordlund and Tomlinson values reproduced from FHWA's printed examples, PCI section tables, the strand model's published example, and the AISC catalogue's exact properties.</p></div>
+        <div class="card reveal"><h3>Lateral</h3><p>An H-pile in layered sand from FHWA&rsquo;s driven pile manual: sixteen loads, the moments within 0.2% and the deflections within 0.7%.</p></div>
+        <div class="card reveal"><h3>Axial</h3><p>Drilled shaft and driven pile examples of three FHWA manuals, each value within 0.7%.</p></div>
+        <div class="card reveal"><h3>Independent runs</h3><p>32 poles and 128 shafts solved in another program too: head deflections within 1.2%.</p></div>
       </div>
+      <p class="more-link reveal"><a href="/verification/">See every comparison, number by number &rarr;</a></p>
     </div>
   </section>
 
@@ -749,6 +545,10 @@
         <li>ANSI/AISC 360-22 (2022). <em>Specification for Structural Steel Buildings</em>; AISC Shapes Database v16.0 (2023).</li>
         <li>PCI Prestressed Concrete Piling Committee (2025). Recommended practice for design, manufacture, and installation of prestressed concrete piling, RP-156-25. <em>PCI Journal</em>, 70(6).</li>
         <li>Devalapura, R.K. and Tadros, M.K. (1992). Stress-strain modeling of 270 ksi low-relaxation prestressing strands. <em>PCI Journal</em>, March-April 1992.</li>
+        <li>ASCE (2019). <em>Wood Pole Structures for Electrical Transmission Lines</em>, MOP 141; ASCE/SEI 48-19, <em>Design of Steel Transmission Pole Structures.</em></li>
+        <li>ASCE (2026). <em>Overhead Power Line and Substation Foundations</em>, MOP 161.</li>
+        <li>ANSI O5.1-2017. <em>Wood Poles: Specifications and Dimensions.</em></li>
+        <li>USDA Rural Utilities Service. Bulletin 1724E-205, <em>Design Guide: Preliminary Embedment Depths for Concrete and Steel Poles.</em></li>
         <li>AASHTO (2020). <em>AASHTO LRFD Bridge Design Specifications</em>, 9th ed.</li>
       </ol>
     </div>
@@ -757,7 +557,7 @@
   <section aria-labelledby="closing-title">
     <div class="container closing reveal">
       <h2 id="closing-title">Run a pile you already know the answer to.</h2>
-      <p>Download PileTrix Studio free, with no account, and check it against a case you trust. Then sign in to try the Pro features free.</p>
+      <p>Download PileTrix Studio free, with no account, and check it against a case you trust. Then sign in to try the Pro features for 30 days.</p>
       <div class="cta-row">
         <a class="btn btn--primary btn--lg" href="/#download">Download free</a>
         <a class="btn btn--ghost btn--lg" href="/pricing/">Compare plans</a>
@@ -782,7 +582,8 @@
         <h2>Product</h2>
         <ul>
           <li><a href="/features/">Features</a></li>
-          <li><a href="/#pro">Pro</a></li>
+          <li><a href="/pro/">Pro</a></li>
+          <li><a href="/verification/">Verification</a></li>
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/whats-new/">What's new</a></li>
           <li><a href="/#download">Download</a></li>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+<title>A frame whose support reaction, reversed, becomes the head loads of a pile in layered soil</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<rect width="640" height="400" fill="#0E1424"/>
+<rect x="0" y="228" width="640" height="44" fill="#A89B5B" fill-opacity="0.22"/>
+<rect x="0" y="272" width="640" height="52" fill="#F0D08A" fill-opacity="0.22"/>
+<rect x="0" y="324" width="640" height="76" fill="#8CC084" fill-opacity="0.22"/>
+<path d="M0,272 H640" stroke="#94A3B8" stroke-opacity="0.35"/>
+<path d="M0,324 H640" stroke="#94A3B8" stroke-opacity="0.35"/>
+<path d="M0,228 H640" stroke="#94A3B8" stroke-width="1.8"/>
+<path d="M96,196 V58" stroke="#7DB1FF" stroke-width="6" stroke-linecap="round"/>
+<path d="M216,196 V58" stroke="#7DB1FF" stroke-width="6" stroke-linecap="round"/>
+<path d="M336,196 V58" stroke="#7DB1FF" stroke-width="6" stroke-linecap="round"/>
+<path d="M96,150 H336" stroke="#7DB1FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M96,104 H336" stroke="#7DB1FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M96,58 H336" stroke="#7DB1FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M86,208 h20 l-10,-12 z" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<path d="M206,208 h20 l-10,-12 z" fill="none" stroke="#94A3B8" stroke-width="2"/>
+<path d="M48,150 H84" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M48,104 H84" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M48,58 H84" stroke="#F59E0B" stroke-width="2.4" marker-end="url(#a)"/>
+<circle cx="336" cy="196" r="15" fill="none" stroke="#F59E0B" stroke-width="2.4" stroke-dasharray="5 4"/>
+<path d="M354,190 C410,168 436,150 474,146" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<rect x="494" y="216" width="32" height="156" fill="#CBD5E1" fill-opacity="0.9" stroke="#E2E8F0" stroke-width="1.5"/>
+<path d="M510,150 V210" stroke="#F59E0B" stroke-width="3.4" marker-end="url(#a)"/>
+<path d="M432,216 H488" stroke="#F59E0B" stroke-width="3.4" marker-end="url(#a)"/>
+<path d="M534,190 A28,28 0 0 1 540,232" fill="none" stroke="#F59E0B" stroke-width="3.4" marker-end="url(#a)"/>
+<path d="M526,244 h6 l3,-5 l6,10 l6,-10 l6,10 l3,-5 h8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<path d="M526,264 h6 l3,-5 l6,10 l6,-10 l6,10 l3,-5 h8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<path d="M526,290 h6 l3,-5 l6,10 l6,-10 l6,10 l3,-5 h8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<path d="M526,312 h6 l3,-5 l6,10 l6,-10 l6,10 l3,-5 h8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<path d="M494,340 h-6 l-3,-5 l-6,10 l-6,-10 l-6,10 l-3,-5 h-8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<path d="M494,360 h-6 l-3,-5 l-6,10 l-6,-10 l-6,10 l-3,-5 h-8" fill="none" stroke="#5EEAD4" stroke-width="1.8"/>
+<text x="520" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FCD34D">P</text>
+<text x="438" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FCD34D">V</text>
+<text x="560" y="214" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FCD34D">M</text>
+<text x="96" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#CBD5E1">Structure in StruTrix Studio</text>
+<text x="436" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#CBD5E1">Head loads of the pile</text>
+</svg>

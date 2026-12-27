@@ -46,7 +46,7 @@
 
   <!-- The answer, from the program's own analysis -->
   <rect x="72" y="300" width="540" height="150" rx="16" fill="#1c2233" stroke="rgba(148,163,184,0.22)"/>
-  <text x="92" y="328" font-size="14.5" fill="#e2e8f0">Both ran in PileAxis on your computer:</text>
+  <text x="92" y="328" font-size="14.5" fill="#e2e8f0">Both ran in PileTrix Studio, on your PC:</text>
   <g font-size="14.5">
     <circle cx="100" cy="353" r="7" fill="#2f9e5a"/>
     <text x="116" y="358" fill="#e2e8f0">36 in: head 0.62 in, every lamp green</text>

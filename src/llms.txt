@@ -14,9 +14,20 @@
 - Parametric studies (Pro): one or two inputs swept as a curve or a heat map of the structural or soil ratio or the head deflection. Monte Carlo studies (Pro): Latin Hypercube sampling of normal, lognormal, uniform or triangular inputs, the probability of exceeding a ratio of 1 or a deflection limit, a sensitivity ranking by rank correlation, and lognormal fragility curves.
 - Your own AI assistant (for example Claude), connected to your cloud projects, creates pile analyses from a geotechnical report, reads the open analysis and its results on your computer, runs changed versions there with the program's own analysis, and proposes one that only you can apply. The program's own AI Assistant window was retired in version 12.033.
 
+## Verification
+
+- The verification page sets 66 of the program's results beside the values published in FHWA-NHI-16-064, FHWA-SA-91-048, FHWA-NHI-18-024, FHWA-NHI-10-016, FHWA-SA-98-074, RUS Bulletin 1724E-205, ASCE MOP 141 and PCI RP-156-25, and Hetenyi's closed form. All of them are within 1%, and the largest difference is 0.7%.
+- In 160 runs of an independent p-y program (32 embedded poles, 128 drilled shafts, four layered soil columns) head deflections agree within 1.2% and largest moments within 0.6%.
+- No published lateral case in weak or strong rock is reproduced.
+- The comparisons are RamisoftSolutions' own; none of those publishers has reviewed or endorsed the program.
+
+## What it does not do
+
+- It analyses one pile in one bending plane: no pile group interaction (p-multipliers are entered), no bending about both axes at once, no load combinations written from a code, no wave-equation driveability, no liquefaction or lateral spreading, no time-history response. Cyclic p-y curves exist for sand only.
+
 ## Latest version
 
-Version 12.063 (December 27, 2026; Microsoft Store package 12.0.63.0): results change, so run saved projects again. The resistance of sand between about one and five diameters, the stress in layered soil and a drilled shaft's side friction in clay (the FHWA drilled shaft manual's 2018 edition) corrected or updated, and a pile's tip no longer resists uplift.
+Version 12.063 (December 27, 2026; Microsoft Store package 12.0.63.0): sand follows the published p-y curves more closely (its lateral resistance between about one and five diameters down is up to a quarter lower than in earlier versions), layered soil is read layer by layer, a drilled shaft's side friction in clay follows the FHWA drilled shaft manual's 2018 edition, and uplift is carried by side friction and weight alone. Lateral and axial results both move, so run a saved project again before relying on it.
 
 ## Free, with no limits
 
@@ -24,14 +35,16 @@ Version 12.063 (December 27, 2026; Microsoft Store package 12.0.63.0): results c
 - The program sets no limit on the number of pile analyses in a project, soil layers or load cases, in any plan.
 - No time limit, no watermark, no advertising and no telemetry. No account is needed, and it works offline.
 - It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing restricts commercial use.
-- A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, worked examples opened as your own copy, an AI assistant connector, and a free trial of every Pro feature.
-- Pro features include driven precast pretensioned piles and steel H-piles, directly embedded wood and steel poles, user-defined tabular p-y curves, pushover capacity curves, parametric and Monte Carlo studies, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs a StruTrix Studio subscription or trial).
-- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. Once sales open it is sold by our merchant of record, which takes the payment; every Pro feature is free to try first.
+- A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, worked examples opened as your own copy, an AI assistant connector, and a 30-day trial of every Pro feature.
+- Pro features include driven precast pretensioned piles and steel H-piles, directly embedded wood and steel poles, user-defined tabular p-y curves, pushover capacity curves, parametric and Monte Carlo studies, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs StruTrix Studio Pro or its trial).
+- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. Once sales open it is sold by our merchant of record, which takes the payment; every Pro feature is free to try for 30 days first.
 
 ## Pages
 
 - [Home](https://www.piletrix.com/): what the program does, the four pile systems, the Pro features and the plans
-- [Features](https://www.piletrix.com/features/): the engineering in detail, the validation, and what it does not do
+- [Features](https://www.piletrix.com/features/): the engineering in detail, the references, and what it does not do
+- [Pro](https://www.piletrix.com/pro/): driven piles, embedded poles, pushover, parametric and Monte Carlo studies, loads from StruTrix Studio, and tabular p-y curves
+- [Verification](https://www.piletrix.com/verification/): the program's results beside published worked examples and an independent program, and where it stops
 - [Pricing](https://www.piletrix.com/pricing/): the free, signed-in and Pro plans compared, and questions answered
 - [What's new](https://www.piletrix.com/whats-new/): every release in the Microsoft Store, newest first
 - [Support](https://www.piletrix.com/support/): the user's manual, bug reports and feature requests

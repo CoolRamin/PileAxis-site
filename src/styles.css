@@ -2322,7 +2322,7 @@ section {
 
 @media (max-width: 900px) {
   .support-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -2350,6 +2350,9 @@ section {
 .support-card .btn {
   margin-top: auto;
   align-self: flex-start;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .steps {
@@ -2956,4 +2959,501 @@ section {
   .types--4 {
     grid-template-columns: 1fr;
   }
+}
+
+/* ---------- The layout of December 2026, shared with www.strutrix.com (the rules above are the family's shared file) ---------- */
+
+/* The foundation types on Features in two rows of three; two across on a phone. */
+.types--3 {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 620px) {
+  .types--3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+
+.type-card .badge {
+  margin: 0 4px 8px;
+}
+
+/* The verification on Home (#verified): a dark band in teal and amber with a strip of figures. */
+.spotlight {
+  position: relative;
+  background: radial-gradient(ellipse 80% 70% at 0% 0%, #0f3b3a, transparent 60%),
+    radial-gradient(ellipse 70% 60% at 100% 100%, #3a2a0e, transparent 60%), var(--hero-bg);
+  color: var(--hero-ink);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: repeating-linear-gradient(30deg, rgba(45, 212, 191, 0.07) 0 1px, transparent 1px 46px),
+    repeating-linear-gradient(150deg, rgba(45, 212, 191, 0.07) 0 1px, transparent 1px 46px);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 20%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 20%, transparent 100%);
+}
+
+.spotlight .section-head {
+  max-width: 860px;
+}
+
+.spotlight .section-head p:not(.eyebrow) {
+  color: var(--hero-ink-soft);
+}
+
+.spotlight .section-head h2 .grad {
+  background: linear-gradient(100deg, #5eead4, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.spotlight h3 {
+  color: #ffffff;
+}
+
+.spotlight .shot figcaption {
+  color: var(--hero-ink-soft);
+  padding-top: 16px;
+}
+
+.spotlight .shot figcaption strong {
+  color: #ffffff;
+}
+
+.stat-strip {
+  list-style: none;
+  margin: 36px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat {
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.stat__value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.4vw, 40px);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #fbbf24;
+}
+
+.stat__label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14.5px;
+  color: var(--hero-ink-soft);
+}
+
+.spotlight .cta-row,
+.feature-row__text .clauses + .cta-row {
+  margin: 28px 0 0;
+}
+
+@media (max-width: 900px) {
+  .stat-strip {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* A capture across the page, above the cards that explain it. */
+.wide-shot {
+  margin: 0 0 36px;
+}
+
+.spotlight .clauses li {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(148, 163, 184, 0.25);
+  color: var(--hero-ink-soft);
+}
+
+.spotlight .section-head a {
+  color: #5eead4;
+}
+
+/* The verification page's tables. */
+.compare--dense {
+  min-width: 820px;
+  font-variant-numeric: tabular-nums;
+}
+
+.compare--dense th,
+.compare--dense td {
+  padding: 9px 14px;
+}
+
+.compare--dense thead th:not(:first-child),
+.compare--dense td:not(:first-child) {
+  width: auto;
+}
+
+.compare--text {
+  min-width: 640px;
+}
+
+.compare--text thead th:not(:first-child),
+.compare--text td:not(:first-child) {
+  width: auto;
+  text-align: left;
+}
+
+.compare--text td:nth-child(2) {
+  white-space: nowrap;
+}
+
+.compare caption {
+  padding: 14px 18px 12px;
+  text-align: left;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+
+.badge--plain {
+  background: var(--bg-sunk);
+  color: var(--ink-soft);
+}
+
+.verify-note {
+  margin: 18px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+/* The layout of December 2026: a shorter Home, the Pro page, the Pro links on Features. */
+
+/* The standards sit directly under the hero's capture. */
+.standards--early {
+  padding: 40px 0 72px;
+}
+
+.hero-shot .shot figcaption {
+  text-align: center;
+}
+
+.more-link {
+  margin: 34px 0 0;
+  text-align: center;
+  font-weight: 650;
+}
+
+.more-link a,
+.text-link {
+  color: var(--accent-text);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.more-link a:hover,
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.cta-row--center {
+  justify-content: center;
+  margin-top: 44px;
+}
+
+/* A feature row that opens its own section carries the section's heading. */
+.feature-row__text h2 {
+  margin: 14px 0 14px;
+  font-size: clamp(28px, 3.4vw, 40px);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.types--6 {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.types--6 h3 {
+  margin: 10px 0 8px;
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.types--6 .type-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.types--6 .type-card .badge {
+  margin: auto 0 0;
+}
+
+@media (max-width: 960px) {
+  .types--6 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .types--6 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Home's six Pro features: one picture each, cut to one shape, the whole tile a link to its place on /pro/. */
+.pro-tile {
+  position: relative;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.pro-tile:hover {
+  border-color: rgba(184, 169, 246, 0.6);
+  transform: translateY(-2px);
+}
+
+.pro-tile .premium-card__shot {
+  padding: 0;
+}
+
+.pro-tile .premium-card__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 0;
+  border-bottom: 1px solid rgba(184, 169, 246, 0.22);
+  border-radius: 0;
+}
+
+.pro-tile .premium-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pro-tile .premium-card__body p {
+  margin-bottom: 16px;
+}
+
+.pro-tile__link {
+  margin-top: auto;
+  color: #c4b8ff;
+  font-weight: 650;
+  font-size: 14.5px;
+  text-decoration: none;
+}
+
+.pro-tile__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.pro-tile:hover .pro-tile__link {
+  text-decoration: underline;
+}
+
+/* Support on Home, one strip. */
+.support-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 40px;
+  margin-bottom: 36px;
+}
+
+.support-strip > div:first-child {
+  flex: 1 1 420px;
+}
+
+.support-strip h2 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.support-strip p {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.support-strip p a {
+  color: var(--accent-text);
+}
+
+.support-strip__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.page-hero p.page-hero__note:not(.eyebrow) {
+  margin-top: 22px;
+  max-width: 760px;
+  font-size: 14.5px;
+}
+
+/* Features: the Pro features, each a link to its place on /pro/. Their ids are the ones the sections had here. */
+.pro-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.pro-links li {
+  scroll-margin-top: 90px;
+}
+
+.pro-links a {
+  display: block;
+  height: 100%;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(184, 169, 246, 0.24);
+  color: var(--hero-ink-soft);
+  text-decoration: none;
+  font-size: 14.5px;
+}
+
+.pro-links strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16.5px;
+  color: #ffffff;
+}
+
+.pro-links a:hover,
+.pro-links li:target a {
+  border-color: #b8a9f6;
+  background: rgba(184, 169, 246, 0.12);
+}
+
+@media (max-width: 960px) {
+  .pro-links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .pro-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Room between a row, the cards and a wide picture that follow one another. */
+.feature-row__text .cta-row {
+  margin: 26px 0 0;
+}
+
+.feature-row + .spec-grid,
+.feature-row + .wide-shot,
+.spec-grid + .wide-shot {
+  margin-top: 44px;
+}
+
+.premium-showcase .badge {
+  margin-bottom: 14px;
+}
+
+/* On the dark bands: captions, provisions and the account badge keep their contrast. */
+.premium-band .shot figcaption {
+  color: var(--hero-ink-soft);
+}
+
+.premium-band .shot figcaption strong {
+  color: #ffffff;
+}
+
+.premium-band .clauses li {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(148, 163, 184, 0.25);
+  color: var(--hero-ink-soft);
+}
+
+.spotlight .badge--account {
+  background: rgba(45, 212, 191, 0.16);
+  color: #5eead4;
+}
+
+/* ---------- FoundaTrix Studio's own ---------- */
+
+.types--6 p {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+}
+
+.pro-links--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 960px) {
+  .pro-links--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .pro-links--3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The four wizards, two by two, each under its drawing. */
+.premium-grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 960px) {
+  .premium-grid--2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.premium-card__art {
+  padding: 22px 26px 0;
+}
+
+.premium-card__art svg {
+  display: block;
+  width: 160px;
+  height: 92px;
+}
+
+.premium-extras--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 960px) {
+  .premium-extras--3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.feature-row + .feature-row {
+  margin-top: 72px;
+}
+
+.assistant__text > p.assistant__more:not(.eyebrow):not(.assistant__note) {
+  margin: 14px 0 0;
+}
+
+.assistant-band .text-link {
+  color: #5eead4;
 }

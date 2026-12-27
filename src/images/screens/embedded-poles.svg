@@ -83,8 +83,8 @@
 <path d="M70,64 H170" stroke="#F0388F" stroke-width="3.2"/><path d="M170,57 l11,7 l-11,7 z" fill="#F0388F"/>
 <path d="M264,150 V330" stroke="#475569" stroke-width="1.2"/>
 <path d="M259,150 h10 M259,330 h10" stroke="#475569" stroke-width="1.2"/>
-<text x="273" y="244.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Embedment</text>
-<text x="190" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">Wood pole, tamped native soil</text>
+<text x="273" y="244.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A8B4C6">Embedment</text>
+<text x="190" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#A8B4C6">Wood pole, tamped native soil</text>
 <rect x="426" y="150" width="88" height="188" fill="#CBD5E1" fill-opacity="0.75"/>
 <path d="M460.0,26 L480.0,26 L490.0,330 L450.0,330 Z" fill="#6CCBC5" stroke="#2F7F7A" stroke-width="1.2"/>
 <path d="M460.0,26 L467.6,26 L465.2,330 L450.0,330 Z" fill="#AFEDE9" fill-opacity="0.5"/>
@@ -97,7 +97,7 @@
 <path d="M350,56 H449" stroke="#F0388F" stroke-width="3.2"/><path d="M449,49 l11,7 l-11,7 z" fill="#F0388F"/>
 <path d="M536,150 V330" stroke="#475569" stroke-width="1.2"/>
 <path d="M531,150 h10 M531,330 h10" stroke="#475569" stroke-width="1.2"/>
-<text x="545" y="244.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Embedment</text>
-<text x="470" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">Steel pole, concrete backfill</text>
-<text x="616" y="142" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748B">Groundline</text>
+<text x="545" y="244.0" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#A8B4C6">Embedment</text>
+<text x="470" y="388" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#A8B4C6">Steel pole, concrete backfill</text>
+<text x="616" y="142" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#A8B4C6">Groundline</text>
 </svg>

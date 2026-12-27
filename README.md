@@ -8,7 +8,8 @@ mobilization and the global equilibrium independently. Drilled-shaft analysis is
 and no account required.
 
 **Latest version: 12.063 (December 27, 2026).** [Website](https://www.piletrix.com/) ·
-[Features](https://www.piletrix.com/features/) · [What's new](https://www.piletrix.com/whats-new/) ·
+[Features](https://www.piletrix.com/features/) · [Pro](https://www.piletrix.com/pro/) ·
+[Verification](https://www.piletrix.com/verification/) · [What's new](https://www.piletrix.com/whats-new/) ·
 [Changelog](CHANGELOG.md) · [Microsoft Store](https://apps.microsoft.com/detail/9N0QPQL17F66)
 
 > This README describes the program as of its latest version. The website, https://www.piletrix.com, is the complete and
@@ -19,7 +20,7 @@ and no account required.
 ## What PileTrix Studio does
 
 - **Single deep foundations under combined loads**: drilled shafts and caissons, and (Pro) driven precast pretensioned
-  concrete piles and steel H-piles, in layered soil, for every load combination.
+  concrete piles, steel H-piles and directly embedded wood and steel poles, in layered soil, for every load combination.
 - **Lateral and axial together**: the lateral response by the p-y method on a beam on nonlinear springs, coupled with the
   axial response on t-z and Q-z springs, with each node's stiffness from the section's moment-curvature response.
 - **Soil models layer by layer**: Matlock soft clay, stiff clay below and above the water table, Reese sand, API sand, weak
@@ -29,7 +30,7 @@ and no account required.
   ACI 318-25, PCI practice and AISC 360-22 with FHWA driven-pile axial capacity (Pro).
 - **Independent checks**: the soil's mobilization against a resistance-factored capacity and a global-equilibrium audit of
   every solution, and the governing case for section strength, soil capacity, and deflection and settlement.
-- **Loads from StruTrix Studio** (Pro, with a StruTrix Studio subscription or trial): a load case reads its head loads from
+- **Loads from StruTrix Studio** (Pro, with StruTrix Studio Pro or its trial): a load case reads its head loads from
   one support of a StruTrix Studio structure saved in the same cloud job, under a combination or a basic load case, in the
   plane chosen, and reads the latest saved version before every run.
 - **Directly embedded wood and steel poles** (Pro): a utility pole set in a backfilled hole as its own foundation, its
@@ -49,9 +50,9 @@ and no account required.
 
 ## New in version 12.063
 
-- Results that change, so run saved projects again: sand's lateral resistance between about one and five diameters down, the
-  stress in a layered soil, a drilled shaft's side friction in clay by the 2018 edition of the FHWA drilled shaft manual, and
-  a pile's tip, which no longer resists being pulled up.
+- Sand follows the published p-y curves more closely, layered soil is read layer by layer, a drilled shaft's side friction in
+  clay follows the 2018 edition of the FHWA drilled shaft manual, and uplift is carried by side friction and weight alone.
+  Lateral and axial results both move, so run a saved project again before relying on it.
 - A clay states the test its strength came from (CIUC, UU or UC), and a sand with a blow count whether it is clean or silty.
 - Since version 12.061: wood poles by ANSI O5.1-2017, Pro projects saved to a file on your computer, New opening a project at
   once, and cloud saves that show their progress.
@@ -62,7 +63,7 @@ Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 ## Common questions
 
 - **Can PileTrix Studio read pile head loads from a structural analysis?** Yes: since version 12.029 a load case reads them
-  from a StruTrix Studio structure's support reactions in the same cloud job (Pro, with a StruTrix Studio subscription or
+  from a StruTrix Studio structure's support reactions in the same cloud job (Pro, with StruTrix Studio Pro or its
   trial of your own).
 - **Does PileTrix Studio design directly embedded poles?** Yes, since version 12.042 (in the Store with 12.055): wood and
   steel utility poles set in a backfilled hole, with ASCE MOP 161's backfill cases, the pole checked by ASCE MOP 141 or
@@ -72,12 +73,16 @@ Every release's notes are in [CHANGELOG.md](CHANGELOG.md) and on the website's
 - **Does it have an AI assistant?** It works with the one you already use: an AI assistant connected to your cloud projects
   creates pile analyses from a geotechnical report and, with your permission, reads and runs the analysis open on your
   computer and proposes changes that only you apply. The program's own AI Assistant window was retired in version 12.033.
+- **Is it verified?** The [verification page](https://www.piletrix.com/verification/) sets 66 results beside the values
+  published by FHWA, the Rural Utilities Service, ASCE and PCI: all are within 1%, and the largest difference is 0.7%. In 160
+  runs of an independent p-y program, head deflections agree within 1.2%. No published lateral case in rock is reproduced.
+  The comparisons are RamisoftSolutions' own; those publishers have not reviewed or endorsed the program.
 - **Does it analyse pile groups?** It analyses a single pile; a pile in a group is analysed with AASHTO's group
   p-multipliers per row position.
 - **Is it free?** The drilled shaft's coupled lateral and axial analysis, the built-in p-y soil models, the ACI 318-25
   section check, the soil and equilibrium checks and the PDF submittal report are free, with no limit on model size or time,
   no watermark and no account. It is professional software for real projects, not a student or evaluation edition. The
-  Pro features are a separate set, free to try.
+  Pro features are a separate set, free to try for 30 days.
 - **Is PileTrix Studio the same program as PileAxis?** Yes: PileAxis was renamed PileTrix Studio on October 31, 2026 (version
   12.024). Projects, files, cloud jobs and accounts are unchanged.
 
@@ -89,7 +94,7 @@ the public place to report a bug in the program or ask for a feature: see
 
 **With every Store release**, update together: a new card on top of `src/whats-new/index.html`, the same notes on top of
 [CHANGELOG.md](CHANGELOG.md), this README's "Latest version", "What PileTrix Studio does", "New in version" and "Common
-questions", `src/llms.txt` (its "Latest version"), the home page's announce bar and JSON-LD `softwareVersion`, the sitemap's
+questions", `src/llms.txt` (its "Latest version"), the version `/verification/` names (once its numbers are measured again), the home page's announce bar and JSON-LD `softwareVersion`, the sitemap's
 `lastmod` of the pages changed, and the repository's GitHub description and topics where the headline features change. AI
 search tools read this README as the program's description, so a feature missing here reads to them as a feature the
 program lacks.
@@ -116,8 +121,10 @@ source: no engine code, no project files, no cloud configuration, no build outpu
 
 | Path | File | What it is |
 |---|---|---|
-| `/` | `src/index.html` | Home: what the program does, the four pile systems, the free checks, Pro (driven piles `#driven`, directly embedded poles `#poles`, pushover), head loads from StruTrix Studio (`#structure-link`), your own AI assistant (`#connect`), parametric and Monte Carlo studies (`#studies`), plans, download, support |
-| `/features/` | `src/features/index.html` | The engineering in detail: methods, soil models, axial capacity, section checks, head loads from StruTrix Studio (`#structure-link`), driven piles, directly embedded poles (`#poles`), pushover, studies (`#studies`), the report, the cloud, your own AI assistant (`#connect`), audits, limits, validation, references |
+| `/` | `src/index.html` | Home: what the program does, one tile a Pro feature, the verification, your own AI assistant (`#connect`), plans, download, support |
+| `/features/` | `src/features/index.html` | The free engineering in detail: methods, soil models, axial capacity, checks, the report, the cloud, the assistant, limits and references; each Pro feature links to `/pro/` |
+| `/pro/` | `src/pro/index.html` | Each Pro feature in full: driven piles, embedded poles, pushover, studies, loads from StruTrix Studio, tabular p-y curves and libraries |
+| `/verification/` | `src/verification/index.html` | The program's results beside published worked examples and an independent program, where the comparison stops, and what the tests hold |
 | `/pricing/` | `src/pricing/index.html` | Free, signed in, and Pro, with a comparison table and questions |
 | `/whats-new/` | `src/whats-new/index.html` | Release notes, newest first: one card per Microsoft Store release, from the Store's own "What's new" text |
 | `/support/` | `src/support/index.html` | Where to report a bug, ask for a feature or write privately |
@@ -151,40 +158,48 @@ presentation attributes only.
 - The company is **RamisoftSolutions**, one word.
 - No competitor or competing program is named; where a comparison is needed, the word is "reference".
 - Features that are available to administrators only in the program are not advertised; the Store listing draft
-  (`PileTrix Studio.Store/StoreListing.md`, in the program's repository) names them. Add them the day they open to customers.
+  (`PileTrix.Store/StoreListing.md`, in the program's repository) names them. Add them the day they open to customers.
 - Pricing follows the manual's words (§1.5): free, signed in, Pro, free trial; Pro $49 a month or $490 a year, TripleTrix (all three programs) $169 or $1,690, sold by "our merchant of record" (FastSpring is named only in the terms and privacy policy); no
-  promise of anything free for ever. The trial's length is not stated, because the program counts it from the first sign-in to PileTrix Studio
-  and its length is a server setting.
+  promise of anything free for ever. The trial is 30 days per program, counted
+  from the first sign-in to it.
 - The emphasis is on what the program computes, end to end, and on its engineering accuracy.
 - No connection details of the AI-assistant connector (no address, no client id) anywhere.
 - Fictional project, client and site names only in any picture or example.
 
 ## Pictures
 
-Real captures, from the User's Manual's own tutorial pictures (`LateralPile.UI/ManualImages` in the program's repository, fictional projects, the dark theme), cropped to the chart and saved as WebP: `src/images/screens/parametric-heatmap.webp` (Home `#studies`, Features `#studies`; section 13.3's heat map) and `src/images/screens/monte-carlo-fragility.webp` (the same places; section 13.4's fragility curve). Choose pictures of the model and of results drawn on it, never a table of numbers.
+Real captures (WebP in `src/images/screens/`, the dark theme, a fictional "Sample Project" with pile P-1, taken 2026-12-27 signed
+out, the window's caption row cropped off):
+
+| Picture | Used on | What it is |
+|---|---|---|
+| `overview.webp` | Home (below the hero) | Results, LRFD Profiles: moment and shear for four strength combinations, the status bar with its three lights |
+| `soil-profile.webp` | Home, Features `#soil` | The Soil tab: five layers beside the profile drawn to scale, water table at 10 ft |
+| `interaction.webp` | Home, Features `#section` | Results, Interaction: the strength envelope with each combination's governing demand |
+| `soil-checks.webp` | Home | Results, Soil Checks: lateral and side friction mobilization against 1.0 |
+| `service-profiles.webp` | Features `#analysis` | Results, Service Profiles: deflection and soil reaction |
+| `pdf-report.webp` | Home, Features `#report` | Three pages of the sample's PDF report, composed on a plain ground |
+| `parametric-heatmap.webp` | Home, Pro `#studies` | Cut from the User's Manual's section 13.3 picture |
+| `monte-carlo-histogram.webp`, `monte-carlo-fragility.webp` | Pro `#studies` | Cut from the User's Manual's section 13.4 pictures |
+
+Choose pictures of the model and of results drawn on it, never a table of numbers.
 
 ### Placeholders still to replace
 
-The other product pictures are clean SVG placeholders drawn to look like
-the program's dark theme, inside a `.shot` frame whose bar stands in for the window's caption. Replace each with a real
-capture when one exists:
+The Pro features' other pictures are clean SVG placeholders drawn to look like the program's dark theme (the program shows them only
+signed in with Pro). Replace each with a real capture when one exists:
 
 | Placeholder | Used on | The real screenshot it stands for |
 |---|---|---|
-| `src/images/screens/profiles.svg` | Home (below the hero) | Results tab, LRFD Profiles: deflection, moment, shear and soil reaction for several cases, the governing case highlighted |
-| `src/images/screens/soil-profile.svg` | Home, Features `#soil` | Soil tab: the layer grid beside the Soil Profile graphic, a water table set |
-| `src/images/screens/interaction.svg` | Home, Features `#section` | Results tab, Interaction sub-tab: the P-M diagram with every node's demand |
-| `src/images/screens/summary.svg` | Home | Results tab, Summary: the governing tables for section, soil and service, the status lights lit |
-| `src/images/screens/driven-piles.svg` | Home `#driven`, Features `#driven` | Pile and Section tabs on an HP pile or a voided octagonal precast pile, the section sketch shown |
-| `src/images/screens/pushover.svg` | Home, Features `#pushover` | Pushover screen: two or three capacity curves with yield and hinge events marked |
-| `src/images/screens/pdf-report.svg` | Home, Features `#report` | Two or three pages of the PDF report on the app's background (never a PDF reader's window) |
-| `src/images/screens/py-curve.svg` | Home | The tabular p-y curve editor with its points and curve |
-| `src/images/screens/project-map.svg` | Home | A cloud project's map with its piles and a site-boundary attachment (fictional coordinates) |
-| `src/images/screens/embedded-poles.svg` | Home `#poles`, Features `#poles` | Not a screenshot to replace: an illustration of a wood pole in tamped native soil and a steel pole in concrete backfill (MOP 161's cases i and ii), each loaded at a height (2026-12-13, 12.055); `src/images/types/type-pole.svg` is its pile-system card |
+| `src/images/screens/driven-piles.svg` | Home `#driven`, Pro `#driven` | Pile and Section tabs on an HP pile or a voided octagonal precast pile, the section sketch shown |
+| `src/images/screens/pushover.svg` | Home, Pro `#pushover` | Pushover screen: two or three capacity curves with yield and hinge events marked |
+| `src/images/screens/py-curve.svg` | Home, Pro `#curves` | The tabular p-y curve editor with its points and curve |
+| `src/images/screens/embedded-poles.svg` | Home `#poles`, Pro `#poles` | Not a screenshot to replace: an illustration of a wood pole in tamped native soil and a steel pole in concrete backfill (MOP 161's cases i and ii), each loaded at a height (2026-12-13, 12.055); `src/images/types/type-pole.svg` is its pile-system card |
+| `src/images/screens/structure-link.svg` | Home `#structure-link`, Pro `#structure-link` | Not a screenshot to replace: an illustration of a frame's support reaction becoming a pile's P, V and M (2026-12-27) |
 | `src/images/screens/assistant-geotech.svg` | Home `#connect`, Features `#connect` | Not a screenshot to replace: a generic assistant reading a geotechnical report (fictional "Mill Creek Overpass", boring B-2) and creating a pile analysis with its five-layer soil profile, saved unrun, with the tool names the endpoint really exposes (2026-10-20, PileTrix Studio 12.019 and later) |
 | `src/images/screens/assistant-whatif.svg` | Home `#connect`, Features `#connect` | Not a screenshot to replace: a generic assistant's conversation running two what-if versions of a pile on the engineer's computer, and the proposal in PileTrix Studio's Assistant Requests pane with Apply and Decline (2026-10-20, PileTrix Studio 12.022; FoundaTrix Studio's site has its footing twin) |
 
-The same shot list, with captions, is in the program's Store listing draft (`PileTrix Studio.Store/StoreListing.md`). When
+The same shot list, with captions, is in the program's Store listing draft (`PileTrix.Store/StoreListing.md`). When
 replacing one: a fictional project and client only (never a real one), fictional coordinates on any map, a dark-theme
 window cropped below the caption row, saved as WebP at quality 84 to 86 in `src/images/screens/`; then update the
 `<img>` `src`, `width`, `height` and `alt`.
@@ -238,3 +253,10 @@ Typo fixes and copy improvements are welcome by pull request; see [CONTRIBUTING.
 
 MIT for the website's source and content (see [LICENSE](LICENSE)). The PileTrix Studio program itself is separate,
 closed-source software under its own terms. "PileTrix Studio" and its mark are not licensed for reuse by the MIT license.
+
+## The verification numbers
+
+`/verification/`, Home `#verified`, `src/llms.txt` and "Is it verified?" above state one set of numbers, measured on 2026-12-27 by
+running the engine of version 12.063 on each published example. A published value is printed as its source prints it, and a
+difference is worked from the unrounded result. The independent runs are described without naming the program, the site or its
+client. Measure again when a release changes the engine, and change the version the page names.
