@@ -37,7 +37,7 @@ Version 12.063 (December 27, 2026; Microsoft Store package 12.0.63.0): sand foll
 - It is not a student, educational or evaluation edition: it is the same professional program in every plan, and nothing restricts commercial use.
 - A free account adds cloud projects, in jobs that FoundaTrix Studio and StruTrix Studio share, version history, a recycle bin, a client list, worked examples opened as your own copy, an AI assistant connector, and a 30-day trial of every Pro feature.
 - Pro features include driven precast pretensioned piles and steel H-piles, directly embedded wood and steel poles, user-defined tabular p-y curves, pushover capacity curves, parametric and Monte Carlo studies, maps and location lookup, organization sharing, the firm's name and logo on the report, and a pile's head loads read from a StruTrix Studio structure (which also needs StruTrix Studio Pro or its trial).
-- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. Once sales open it is sold by our merchant of record, which takes the payment; every Pro feature is free to try for 30 days first.
+- Pro costs $49 a month or $490 a year for PileTrix Studio, or $169 a month or $1,690 a year for TripleTrix, all three programs together, in US dollars before tax. It is on sale now, bought inside the program from its Subscription window and sold by our merchant of record, which takes the payment; every Pro feature is free to try for 30 days first.
 
 ## Pages
 
